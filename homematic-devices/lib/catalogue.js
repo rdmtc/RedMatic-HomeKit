@@ -21,6 +21,7 @@ const path = require('path');
 const devicesDir = path.join(__dirname, '..');
 const options = require('../options.json');
 const generic = require('./generic');
+const logic = require('./logic');
 
 let moduleNames;
 
@@ -129,6 +130,25 @@ function describeDevices(ccu) {
                 continue;
             }
 
+            if (logic.isOptIn(device)) {
+                // Logic variables and programs (openccu-lite): rows from the value's description, opt-in
+                const rows = logic.editorRows(device, ccu, iface);
+                if (rows) {
+                    const name = ccu.channelNames[device.ADDRESS] || device.ADDRESS;
+                    devices.push({
+                        iface,
+                        address: device.ADDRESS,
+                        type: device.TYPE,
+                        name,
+                        supported: true,
+                        optIn: true,
+                        ...rows,
+                    });
+                }
+
+                continue;
+            }
+
             if (hasModule(device.TYPE)) {
                 devices.push({iface, ...describeDevice(device, ccu.channelNames)});
                 continue;
@@ -166,4 +186,9 @@ function describeDevices(ccu) {
     return devices.sort((a, b) => a.name.localeCompare(b.name));
 }
 
-module.exports = {moduleName, supportedTypes, hasModule, describeDevice, describeDevices, isOptIn: generic.isOptIn};
+/** devices published only when enabled in the editor: the CCU's virtual remote, Logic variables and programs */
+function isOptIn(device) {
+    return generic.isOptIn(device) || logic.isOptIn(device);
+}
+
+module.exports = {moduleName, supportedTypes, hasModule, describeDevice, describeDevices, isOptIn};

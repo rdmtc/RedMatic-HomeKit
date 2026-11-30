@@ -65,23 +65,30 @@ module.exports = function (RED) {
             this._ccuView = ccu ? names.withNameOverrides(ccu, () => this.devices) : ccu;
         }
 
-        publishDevices(callback) {
+        /**
+         * Create the accessories of every enabled device; with `only`, of the devices
+         * of those interfaces (an addon interface that appeared after the first publish).
+         */
+        publishDevices(callback, only) {
             if (this.closed) {
                 return;
             }
 
             if (!this.ccu.channelNames) {
                 this.error('ccu.channelNames missing');
+                this.publishing = false;
                 return;
             }
 
             if (Object.keys(this.ccu.channelNames).length === 0) {
                 this.error('ccu.channelNames empty');
+                this.publishing = false;
                 return;
             }
 
             if (!this.ccu.metadata.devices) {
                 this.error('ccu.metadata.devices missing');
+                this.publishing = false;
                 return;
             }
 
@@ -98,6 +105,10 @@ module.exports = function (RED) {
 
                 if (!address.match(/:\d+$/)) {
                     const iface = this.ccu.findIface(address);
+                    if (only && !only.includes(iface)) {
+                        return;
+                    }
+
                     if (iface && this.ccu.enabledIfaces.includes(iface) && this.ccu.metadata.devices[iface]) {
                         // the CCU's virtual remote and the like are opt-in (see generic.isOptIn)
                         if (
@@ -251,6 +262,13 @@ module.exports = function (RED) {
             }
 
             if (this.homematicDevices[type] && typeof this.homematicDevices[type] === 'function') {
+                const Module = this.homematicDevices[type];
+                if (typeof Module.supports === 'function' && !Module.supports(dev, this.ccu)) {
+                    // e.g. a Logic variable that holds a text: nothing in HomeKit to show it with
+                    this.warn('not mapped to HomeKit: ' + dev.name + ' ' + rawType);
+                    return;
+                }
+
                 try {
                     return new this.homematicDevices[type](dev, this);
                 } catch (error) {
@@ -277,10 +295,15 @@ module.exports = function (RED) {
             if (status < 1) {
                 this.status({fill: 'red', shape: 'dot', text: 'disconnected'});
             } else if (status === enabled.length) {
-                this.status({fill: 'green', shape: 'dot', text: 'connected'});
+                if (!this.alarmRefused) {
+                    this.status({fill: 'green', shape: 'dot', text: 'connected'});
+                }
+
                 if (!this.ccuConnected) {
                     this.ccuConnected = true;
                     this.publishWhenReady();
+                } else {
+                    this.publishNewIfaces();
                 }
             } else {
                 this.status({fill: 'yellow', shape: 'dot', text: 'partly connected'});
@@ -297,34 +320,73 @@ module.exports = function (RED) {
          * exist and have not changed for a few polls, then publish; give up
          * after the limit and publish whatever is there.
          */
-        publishWhenReady(attempt = 0, seen = null, stableFor = 0) {
+        publishWhenReady(attempt = 0, seen = null, stableFor = 0, only = null) {
             if (this.closed) {
                 return;
             }
 
+            this.publishing = true;
             const devices = (this.ccu.metadata && this.ccu.metadata.devices) || {};
-            const count = this.ccu.enabledIfaces.reduce((n, iface) => n + Object.keys(devices[iface] || {}).length, 0);
+            const ifaces = only || this.ccu.enabledIfaces;
+            const count = ifaces.reduce((n, iface) => n + Object.keys(devices[iface] || {}).length, 0);
             const names = Object.keys(this.ccu.channelNames || {}).length;
             const key = count + '/' + names;
             stableFor = count > 0 && names > 0 && key === seen ? stableFor + 1 : 0;
             if (stableFor < this.readyStable && attempt < this.readyAttempts) {
                 if (attempt === 0) {
-                    this.log('waiting for the ccu device list (' + key + ' devices/names)');
-                    this.status({fill: 'yellow', shape: 'ring', text: 'waiting for devices'});
+                    this.log(
+                        'waiting for the ccu device list (' +
+                            key +
+                            ' devices/names' +
+                            (only ? ' of ' + only.join(', ') : '') +
+                            ')',
+                    );
+                    if (!only) {
+                        this.status({fill: 'yellow', shape: 'ring', text: 'waiting for devices'});
+                    }
                 }
 
                 this.readyTimer = setTimeout(
-                    () => this.publishWhenReady(attempt + 1, key, stableFor),
+                    () => this.publishWhenReady(attempt + 1, key, stableFor, only),
                     this.readyInterval,
                 );
                 return;
             }
 
-            this.status({fill: 'green', shape: 'dot', text: 'connected'});
+            if (!only) {
+                this.status({fill: 'green', shape: 'dot', text: 'connected'});
+            }
+
+            // an interface counts as published once it had devices: one that has none yet
+            // (an addon interface whose device list is still on its way) is looked at again
+            this.publishedIfaces = this.publishedIfaces || new Set();
+            for (const iface of ifaces) {
+                if (Object.keys(devices[iface] || {}).length > 0) {
+                    this.publishedIfaces.add(iface);
+                }
+            }
+
             this.publishDevices(() => {
-                this.log('publish done');
+                this.publishing = false;
+                this.log('publish done' + (only ? ' (' + only.join(', ') + ')' : ''));
                 this.bridgeConfig.waitForHomematic = false;
-            });
+            }, only);
+        }
+
+        /**
+         * An interface that joined after the first publish - on openccu-lite an addon's
+         * (Logic, Alarm) installed or started while Node-RED runs: publish its devices.
+         */
+        publishNewIfaces() {
+            if (this.closed || this.publishing || !this.publishedIfaces) {
+                return;
+            }
+
+            const fresh = (this.ccu.enabledIfaces || []).filter((iface) => !this.publishedIfaces.has(iface));
+            if (fresh.length > 0) {
+                this.log('new interface ' + fresh.join(', ') + ': publishing its devices');
+                this.publishWhenReady(0, null, 0, fresh);
+            }
         }
 
         /** poll interval, number of unchanged polls required, and the give-up limit (tests shorten them) */

@@ -6520,6 +6520,12 @@
    "values"
   ]
  },
+ "module:alarm-area": {
+  "module": "alarm-area",
+  "target": "alarm-area",
+  "verdict": "not proven",
+  "reason": "no fixture"
+ },
  "module:hb-lc-sw2-fm": {
   "module": "hb-lc-sw2-fm",
   "target": "lib/generic-switch",
@@ -6691,6 +6697,18 @@
  "module:hmipw-drs4": {
   "module": "hmipw-drs4",
   "target": "hmipw-drs4",
+  "verdict": "not proven",
+  "reason": "no fixture"
+ },
+ "module:logic-program": {
+  "module": "logic-program",
+  "target": "logic-program",
+  "verdict": "not proven",
+  "reason": "no fixture"
+ },
+ "module:logic-variable": {
+  "module": "logic-variable",
+  "target": "logic-variable",
   "verdict": "not proven",
   "reason": "no fixture"
  }
