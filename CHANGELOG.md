@@ -5,7 +5,7 @@ Notable changes to redmatic-homekit. Format follows
 user-visible change and the reason, not the commit list (the release notes
 append commits automatically).
 
-## [Unreleased]
+## 4.3.0 — 2026-11-30
 
 ### Added
 
