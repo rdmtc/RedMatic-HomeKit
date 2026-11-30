@@ -76,6 +76,35 @@ Gerätetyp öffnen – am besten mit einem Auszug der Gerätebeschreibung
 (`getParamsetDescription`), dann lässt sich die Rolle ohne das Gerät
 nachrüsten.
 
+### openccu-lite: Alarmanlage, Systemvariablen und Programme
+
+Nur auf openccu-lite, ab node-red-contrib-ccu 4.14 (auf einer klassischen CCU gibt
+es diese Geräte nicht):
+
+- **Bereiche des Alarm-Addons** erscheinen automatisch als Alarmanlage
+  (`SecuritySystem`): Hüllschutz ist „Zuhause“, Vollschutz „Abwesend“, einen
+  Nachtmodus gibt es nicht. Während der Ausgangsverzögerung zeigt die Home-App
+  „Wird aktiviert …“ mit der Stufe, die gerade scharf geschaltet wird – auch wenn
+  sie an einem Bedienteil oder in einem Programm gewählt wurde. Sabotage, ein
+  laufender oder noch nicht bestätigter Alarm und „nicht bereit“ (Melder offen)
+  werden angezeigt. Panik, Stummschalten und Bestätigen gibt es in HomeKit nicht.
+  Scharf und unscharf schalten aus der Home-App geht nur, wenn im Alarm-Addon unter
+  Bereiche → _Bereich_ → „Scharf/Unscharf über lite-rpc erlauben“ eingeschaltet ist.
+  Lehnt die Alarmanlage ab (Schalter aus, Melder offen, in der anderen Stufe
+  scharf), springt die Home-App auf den echten Zustand zurück und der Node nennt im
+  Status den Grund.
+- **Systemvariablen und Programme des Logic-Addons** stehen in der Geräteliste und
+  sind wählbar (opt-in). Eine Logikwert-Variable wird ein Schalter oder, wählbar,
+  ein Kontakt-, Anwesenheits- oder Bewegungssensor (eine nur lesbare immer ein
+  Sensor); eine Zahl ein Temperatur-, Feuchte- oder Lichtsensor, wenn ihre Einheit
+  passt (°C, %, lux); eine Werteliste je Eintrag ein Schalter. Texte und Zahlen
+  ohne passende Einheit werden nicht angeboten. Ein Programm wird ein Schalter, der
+  es startet (wie „Start“ in der CCU: das erste „Dann“ ohne die Bedingungen) und
+  sich nach einer Sekunde wieder ausschaltet; wählbar dazu ein Schalter
+  „_Name_ aktiv“.
+- Wird ein Addon installiert, während Node-RED läuft, legt der Node dessen Geräte an,
+  sobald die Schnittstelle erscheint – ohne Neustart.
+
 ## HomeKit-Namen
 
 Accessories und Services heißen wie Gerät und Kanal in der CCU. Seit 4.1.0

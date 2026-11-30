@@ -5,6 +5,31 @@ Notable changes to redmatic-homekit. Format follows
 user-visible change and the reason, not the commit list (the release notes
 append commits automatically).
 
+## [Unreleased]
+
+### Added
+
+- **openccu-lite: alarm areas as a security system.** The areas of the
+  alarm addon appear automatically as HomeKit security systems: perimeter
+  protection is "Home", full protection "Away", no night mode. During the
+  exit delay the Home app shows the level being armed, also when the area
+  was armed on a keypad or by a program (with the alarm addon's `ARM_LEVEL`;
+  an older addon shows what the bridge armed itself). Tamper, a running or
+  unacknowledged alarm and "not ready" are shown; panic, silence and
+  acknowledge are not offered. A command the alarm system refuses - its
+  switch "Allow arming and disarming over lite-rpc" is off, a sensor is
+  open, the area is armed at the other level - is answered as "not allowed"
+  so the Home app returns to the real state, and the node's status names the
+  reason and, for the switch, where to set it.
+- **openccu-lite: system variables and programs of the Logic addon**, opt-in
+  in the device list: a boolean as a switch or a contact, occupancy or
+  motion sensor, a number as a temperature, humidity or light sensor where
+  its unit fits, a list as one switch per entry; a program as a switch that
+  starts it and turns itself off after a second, optionally with a second
+  switch for its active flag.
+- The homematic devices node publishes the devices of an interface that
+  appears after its first publish - an addon installed while Node-RED runs.
+
 ## 4.2.1 — 2026-11-27
 
 ### Fixed

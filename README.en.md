@@ -65,6 +65,32 @@ If a device is missing from the homematic node's list, open an issue with
 the device type, ideally with its `getParamsetDescription` output — the
 role can then be added without the hardware.
 
+### openccu-lite: alarm system, system variables and programs
+
+On openccu-lite only, with node-red-contrib-ccu 4.14 or later (a classic CCU has
+none of these devices):
+
+- **The areas of the alarm addon** appear automatically as a security system
+  (`SecuritySystem`): perimeter protection is "Home", full protection "Away";
+  there is no night mode. During the exit delay the Home app shows "Arming…" with
+  the level being armed, also when it was chosen on a keypad or by a program.
+  Tamper, an alarm that is running or not yet acknowledged, and "not ready" (a
+  sensor open) are shown. Panic, silence and acknowledge are not offered in
+  HomeKit. Arming and disarming from the Home app works only when the alarm addon
+  allows it: Bereiche → _area_ → "Allow arming and disarming over lite-rpc". When
+  the alarm system refuses (switch off, a sensor open, armed at the other level),
+  the Home app returns to the real state and the node's status says why.
+- **System variables and programs of the Logic addon** are listed in the device
+  list and selected one by one (opt-in). A boolean variable becomes a switch or,
+  on choice, a contact, occupancy or motion sensor (a read-only one always a
+  sensor); a number a temperature, humidity or light sensor when its unit fits
+  (°C, %, lux); a list one switch per entry. Texts and numbers without a fitting
+  unit are not offered. A program becomes a switch that starts it (like the CCU's
+  "start": its first "then" without the conditions) and turns itself off after a
+  second; on choice, a second switch "_name_ aktiv" for its active flag.
+- When an addon is installed while Node-RED runs, the node adds its devices as
+  soon as the interface appears, without a restart.
+
 ## HomeKit names
 
 Accessories and services are named like the device and channel in the

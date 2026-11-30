@@ -339,6 +339,17 @@
     <p>Für bekannte Gerätetypen gibt es speziell abgestimmte Module. Alle anderen Geräte werden aus ihrer
     Gerätebeschreibung (Kanaltypen und Datenpunkte) zugeordnet; das umfasst auch neue, Homebrew- und
     CUxD-Geräte. Fehlt ein Gerät, bitte ein Issue mit dem Gerätetyp öffnen.</p>
+    <h3>openccu-lite: Alarmanlage, Systemvariablen, Programme</h3>
+    <p>Nur auf openccu-lite. Die Bereiche des Alarm-Addons erscheinen automatisch als Alarmanlage (Hüllschutz =
+    „Zuhause“, Vollschutz = „Abwesend“, kein Nachtmodus). Scharf/Unscharf aus der Home-App nur mit
+    Bereiche → <i>Bereich</i> → „Scharf/Unscharf über lite-rpc erlauben“ im Alarm-Addon; eine Ablehnung zeigt der
+    Status des Nodes. Systemvariablen und Programme des Logic-Addons sind opt-in: Haken setzen und in der
+    Auswahlliste wählen, was sie in HomeKit werden (Variable: Schalter oder Sensor; Programm: „Run“ = ein Schalter,
+    der es startet, „Run + Active“ = dazu ein Schalter „<i>Name</i> aktiv“).</p>
+    <p><i>English:</i> on openccu-lite only. The alarm addon's areas appear automatically as a security system
+    (perimeter = Home, full = Away, no night mode); arming from the Home app needs "Allow arming and disarming over
+    lite-rpc" on the area in the alarm addon, a refusal shows in the node's status. The Logic addon's variables and
+    programs are opt-in: tick them and choose what they become in the dropdown.</p>
     <h3>Hinweise</h3>
     <p>Gerätenamen werden von der CCU übernommen (Kanalnamen für Kanäle), sofern kein HomeKit-Name gesetzt ist. Zubehörteile behalten ihre Identität
     über Neustarts und Updates, solange die Geräteadresse gleich bleibt. Nach dem Ändern der Auswahl ist ein
