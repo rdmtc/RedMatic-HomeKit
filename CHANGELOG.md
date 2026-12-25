@@ -5,6 +5,27 @@ Notable changes to redmatic-homekit. Format follows
 user-visible change and the reason, not the commit list (the release notes
 append commits automatically).
 
+## Unreleased
+
+### Added
+
+- **HmIP-BSM: the virtual channels 5 and 6** (#329, requested by @HookHM). An
+  HmIP actuator has three virtual channels per output; the module published the
+  first one only (channel 4), so whoever had linked the buttons to channel 6 in
+  the CCU could not use it in HomeKit. Channels 5 and 6 can now be enabled in the
+  homematic node, and channel 4 can be unchecked. The same applies to the other
+  single-output switch actuators with a module: HmIP-BSL, HmIP-FSM/FSM16,
+  HmIP-PS, HmIP-PSM (with its -CH, -IT, -PE and -UK variants, which had no rows
+  in the editor at all) and HmIP-PCBS/PCBS-BAT/PCBS2. Existing pairings are not
+  touched: the first channel keeps its accessory, service and subtype, and each
+  further channel gets its own.
+
+### Changed
+
+- **HmIP-BSM, HmIP-PCBS, HmIP-PCBS-BAT, HmIP-PCBS2: no service type dropdown
+  any more.** The editor offered one, but these modules always published a
+  Lightbulb (BSM) or a Switch (PCBS) whatever was chosen.
+
 ## 4.3.1 — 2026-12-25
 
 ### Fixed

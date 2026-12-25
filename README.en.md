@@ -61,6 +61,15 @@ channels match a known role. About 190 device types keep dedicated modules
 (thermostat logic, blinds with slats, HmIP-BSL LEDs, sirens, …) which take
 precedence over the generic mapping.
 
+**Virtual channels:** an HmIP actuator has three virtual channels per output,
+combined in the CCU by its link logic. In the homematic node the first of them is
+selected as before; the other two can be enabled as well, and the first can be
+unchecked - on the HmIP-BSM, for example, channels 5 and 6 next to channel 4 when
+the buttons are linked to channel 6 in the CCU. Since 4.4.0 this also applies to
+the switch actuators with one output (HmIP-BSM, HmIP-BSL, HmIP-FSM/FSM16,
+HmIP-PS, HmIP-PSM in all variants, HmIP-PCBS/PCBS-BAT/PCBS2); existing pairings
+stay unchanged.
+
 If a device is missing from the homematic node's list, open an issue with
 the device type, ideally with its `getParamsetDescription` output — the
 role can then be added without the hardware.

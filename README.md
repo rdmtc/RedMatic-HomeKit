@@ -71,6 +71,15 @@ Rolle entsprechen. Für rund 190 Gerätetypen gibt es weiterhin speziell
 abgestimmte Module (Thermostat-Logik, Rollladen mit Lamellen, LEDs des
 HmIP-BSL, Sirenen, …), die Vorrang vor der generischen Zuordnung haben.
 
+**Virtuelle Kanäle:** Ein HmIP-Aktor hat je Ausgang drei virtuelle Kanäle,
+die in der CCU über die Verknüpfungslogik zusammenwirken. Im homematic-Node ist
+der erste davon wie bisher ausgewählt; die beiden anderen lassen sich zusätzlich
+einschalten, und der erste lässt sich abwählen – etwa beim HmIP-BSM die Kanäle 5
+und 6 neben Kanal 4, wenn die Tasten in der CCU auf Kanal 6 verknüpft sind. Seit
+4.4.0 gilt das auch für die Schaltaktoren mit einem Ausgang (HmIP-BSM, HmIP-BSL,
+HmIP-FSM/FSM16, HmIP-PS, HmIP-PSM in allen Varianten, HmIP-PCBS/PCBS-BAT/PCBS2);
+bestehende Kopplungen bleiben unverändert.
+
 Fehlt ein Gerät in der Liste des homematic-Nodes, bitte ein Issue mit dem
 Gerätetyp öffnen – am besten mit einem Auszug der Gerätebeschreibung
 (`getParamsetDescription`), dann lässt sich die Rolle ohne das Gerät
