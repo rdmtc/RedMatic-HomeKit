@@ -1,0 +1,2026 @@
+{
+ "HmIP-BSM/Switch": [
+  {
+   "id": "e0960beb-61f0-45ae-aa87-da8ef11c328e",
+   "name": "HmIP-BSM",
+   "services": [
+    {
+     "type": "AccessoryInformation",
+     "name": "",
+     "chars": [
+      "Identify=false",
+      "Manufacturer=\"eQ-3\"",
+      "Model=\"HmIP-BSM\"",
+      "Name=\"HmIP-BSM\"",
+      "Serial Number=\"VCU2128127\"",
+      "Firmware Revision=\"1.18.12\""
+     ]
+    },
+    {
+     "type": "Lightbulb",
+     "subtype": "0",
+     "name": "HmIP-BSM",
+     "chars": [
+      "Name=\"HmIP-BSM\"",
+      "On=false"
+     ]
+    }
+   ]
+  }
+ ],
+ "HmIP-BSM/Switch/subs": [
+  "HmIP-RF.VCU2128127:0.UNREACH",
+  "HmIP-RF.VCU2128127:3.STATE"
+ ],
+ "HmIP-BSM/Outlet": [
+  {
+   "id": "e0960beb-61f0-45ae-aa87-da8ef11c328e",
+   "name": "HmIP-BSM",
+   "services": [
+    {
+     "type": "AccessoryInformation",
+     "name": "",
+     "chars": [
+      "Identify=false",
+      "Manufacturer=\"eQ-3\"",
+      "Model=\"HmIP-BSM\"",
+      "Name=\"HmIP-BSM\"",
+      "Serial Number=\"VCU2128127\"",
+      "Firmware Revision=\"1.18.12\""
+     ]
+    },
+    {
+     "type": "Lightbulb",
+     "subtype": "0",
+     "name": "HmIP-BSM",
+     "chars": [
+      "Name=\"HmIP-BSM\"",
+      "On=false"
+     ]
+    }
+   ]
+  }
+ ],
+ "HmIP-BSM/Outlet/subs": [
+  "HmIP-RF.VCU2128127:0.UNREACH",
+  "HmIP-RF.VCU2128127:3.STATE"
+ ],
+ "HmIP-BSM/Lightbulb": [
+  {
+   "id": "e0960beb-61f0-45ae-aa87-da8ef11c328e",
+   "name": "HmIP-BSM",
+   "services": [
+    {
+     "type": "AccessoryInformation",
+     "name": "",
+     "chars": [
+      "Identify=false",
+      "Manufacturer=\"eQ-3\"",
+      "Model=\"HmIP-BSM\"",
+      "Name=\"HmIP-BSM\"",
+      "Serial Number=\"VCU2128127\"",
+      "Firmware Revision=\"1.18.12\""
+     ]
+    },
+    {
+     "type": "Lightbulb",
+     "subtype": "0",
+     "name": "HmIP-BSM",
+     "chars": [
+      "Name=\"HmIP-BSM\"",
+      "On=false"
+     ]
+    }
+   ]
+  }
+ ],
+ "HmIP-BSM/Lightbulb/subs": [
+  "HmIP-RF.VCU2128127:0.UNREACH",
+  "HmIP-RF.VCU2128127:3.STATE"
+ ],
+ "HmIP-BSM/Fan": [
+  {
+   "id": "e0960beb-61f0-45ae-aa87-da8ef11c328e",
+   "name": "HmIP-BSM",
+   "services": [
+    {
+     "type": "AccessoryInformation",
+     "name": "",
+     "chars": [
+      "Identify=false",
+      "Manufacturer=\"eQ-3\"",
+      "Model=\"HmIP-BSM\"",
+      "Name=\"HmIP-BSM\"",
+      "Serial Number=\"VCU2128127\"",
+      "Firmware Revision=\"1.18.12\""
+     ]
+    },
+    {
+     "type": "Lightbulb",
+     "subtype": "0",
+     "name": "HmIP-BSM",
+     "chars": [
+      "Name=\"HmIP-BSM\"",
+      "On=false"
+     ]
+    }
+   ]
+  }
+ ],
+ "HmIP-BSM/Fan/subs": [
+  "HmIP-RF.VCU2128127:0.UNREACH",
+  "HmIP-RF.VCU2128127:3.STATE"
+ ],
+ "HmIP-BSM/Valve": [
+  {
+   "id": "e0960beb-61f0-45ae-aa87-da8ef11c328e",
+   "name": "HmIP-BSM",
+   "services": [
+    {
+     "type": "AccessoryInformation",
+     "name": "",
+     "chars": [
+      "Identify=false",
+      "Manufacturer=\"eQ-3\"",
+      "Model=\"HmIP-BSM\"",
+      "Name=\"HmIP-BSM\"",
+      "Serial Number=\"VCU2128127\"",
+      "Firmware Revision=\"1.18.12\""
+     ]
+    },
+    {
+     "type": "Lightbulb",
+     "subtype": "0",
+     "name": "HmIP-BSM",
+     "chars": [
+      "Name=\"HmIP-BSM\"",
+      "On=false"
+     ]
+    }
+   ]
+  }
+ ],
+ "HmIP-BSM/Valve/subs": [
+  "HmIP-RF.VCU2128127:0.UNREACH",
+  "HmIP-RF.VCU2128127:3.STATE"
+ ],
+ "HmIP-BSM/ValveIrrigation": [
+  {
+   "id": "e0960beb-61f0-45ae-aa87-da8ef11c328e",
+   "name": "HmIP-BSM",
+   "services": [
+    {
+     "type": "AccessoryInformation",
+     "name": "",
+     "chars": [
+      "Identify=false",
+      "Manufacturer=\"eQ-3\"",
+      "Model=\"HmIP-BSM\"",
+      "Name=\"HmIP-BSM\"",
+      "Serial Number=\"VCU2128127\"",
+      "Firmware Revision=\"1.18.12\""
+     ]
+    },
+    {
+     "type": "Lightbulb",
+     "subtype": "0",
+     "name": "HmIP-BSM",
+     "chars": [
+      "Name=\"HmIP-BSM\"",
+      "On=false"
+     ]
+    }
+   ]
+  }
+ ],
+ "HmIP-BSM/ValveIrrigation/subs": [
+  "HmIP-RF.VCU2128127:0.UNREACH",
+  "HmIP-RF.VCU2128127:3.STATE"
+ ],
+ "HmIP-BSM/undefined": [
+  {
+   "id": "e0960beb-61f0-45ae-aa87-da8ef11c328e",
+   "name": "HmIP-BSM",
+   "services": [
+    {
+     "type": "AccessoryInformation",
+     "name": "",
+     "chars": [
+      "Identify=false",
+      "Manufacturer=\"eQ-3\"",
+      "Model=\"HmIP-BSM\"",
+      "Name=\"HmIP-BSM\"",
+      "Serial Number=\"VCU2128127\"",
+      "Firmware Revision=\"1.18.12\""
+     ]
+    },
+    {
+     "type": "Lightbulb",
+     "subtype": "0",
+     "name": "HmIP-BSM",
+     "chars": [
+      "Name=\"HmIP-BSM\"",
+      "On=false"
+     ]
+    }
+   ]
+  }
+ ],
+ "HmIP-BSM/undefined/subs": [
+  "HmIP-RF.VCU2128127:0.UNREACH",
+  "HmIP-RF.VCU2128127:3.STATE"
+ ],
+ "HmIP-BSL/Switch": [
+  {
+   "id": "d6fd1043-4a3f-4c8c-a101-f103e9610cde",
+   "name": "HmIP-BSL",
+   "services": [
+    {
+     "type": "AccessoryInformation",
+     "name": "",
+     "chars": [
+      "Identify=false",
+      "Manufacturer=\"eQ-3\"",
+      "Model=\"HmIP-BSL\"",
+      "Name=\"HmIP-BSL\"",
+      "Serial Number=\"VCU6985973\"",
+      "Firmware Revision=\"2.0.2\""
+     ]
+    },
+    {
+     "type": "Switch",
+     "subtype": "0",
+     "name": "HmIP-BSL",
+     "chars": [
+      "Name=\"HmIP-BSL\"",
+      "On=false"
+     ]
+    }
+   ]
+  }
+ ],
+ "HmIP-BSL/Switch/subs": [
+  "HmIP-RF.VCU6985973:0.UNREACH",
+  "HmIP-RF.VCU6985973:3.STATE"
+ ],
+ "HmIP-BSL/Outlet": [
+  {
+   "id": "d6fd1043-4a3f-4c8c-a101-f103e9610cde",
+   "name": "HmIP-BSL",
+   "services": [
+    {
+     "type": "AccessoryInformation",
+     "name": "",
+     "chars": [
+      "Identify=false",
+      "Manufacturer=\"eQ-3\"",
+      "Model=\"HmIP-BSL\"",
+      "Name=\"HmIP-BSL\"",
+      "Serial Number=\"VCU6985973\"",
+      "Firmware Revision=\"2.0.2\""
+     ]
+    },
+    {
+     "type": "Switch",
+     "subtype": "0",
+     "name": "HmIP-BSL",
+     "chars": [
+      "Name=\"HmIP-BSL\"",
+      "On=false"
+     ]
+    }
+   ]
+  }
+ ],
+ "HmIP-BSL/Outlet/subs": [
+  "HmIP-RF.VCU6985973:0.UNREACH",
+  "HmIP-RF.VCU6985973:3.STATE"
+ ],
+ "HmIP-BSL/Lightbulb": [
+  {
+   "id": "d6fd1043-4a3f-4c8c-a101-f103e9610cde",
+   "name": "HmIP-BSL",
+   "services": [
+    {
+     "type": "AccessoryInformation",
+     "name": "",
+     "chars": [
+      "Identify=false",
+      "Manufacturer=\"eQ-3\"",
+      "Model=\"HmIP-BSL\"",
+      "Name=\"HmIP-BSL\"",
+      "Serial Number=\"VCU6985973\"",
+      "Firmware Revision=\"2.0.2\""
+     ]
+    },
+    {
+     "type": "Switch",
+     "subtype": "0",
+     "name": "HmIP-BSL",
+     "chars": [
+      "Name=\"HmIP-BSL\"",
+      "On=false"
+     ]
+    }
+   ]
+  }
+ ],
+ "HmIP-BSL/Lightbulb/subs": [
+  "HmIP-RF.VCU6985973:0.UNREACH",
+  "HmIP-RF.VCU6985973:3.STATE"
+ ],
+ "HmIP-BSL/Fan": [
+  {
+   "id": "d6fd1043-4a3f-4c8c-a101-f103e9610cde",
+   "name": "HmIP-BSL",
+   "services": [
+    {
+     "type": "AccessoryInformation",
+     "name": "",
+     "chars": [
+      "Identify=false",
+      "Manufacturer=\"eQ-3\"",
+      "Model=\"HmIP-BSL\"",
+      "Name=\"HmIP-BSL\"",
+      "Serial Number=\"VCU6985973\"",
+      "Firmware Revision=\"2.0.2\""
+     ]
+    },
+    {
+     "type": "Switch",
+     "subtype": "0",
+     "name": "HmIP-BSL",
+     "chars": [
+      "Name=\"HmIP-BSL\"",
+      "On=false"
+     ]
+    }
+   ]
+  }
+ ],
+ "HmIP-BSL/Fan/subs": [
+  "HmIP-RF.VCU6985973:0.UNREACH",
+  "HmIP-RF.VCU6985973:3.STATE"
+ ],
+ "HmIP-BSL/Valve": [
+  {
+   "id": "d6fd1043-4a3f-4c8c-a101-f103e9610cde",
+   "name": "HmIP-BSL",
+   "services": [
+    {
+     "type": "AccessoryInformation",
+     "name": "",
+     "chars": [
+      "Identify=false",
+      "Manufacturer=\"eQ-3\"",
+      "Model=\"HmIP-BSL\"",
+      "Name=\"HmIP-BSL\"",
+      "Serial Number=\"VCU6985973\"",
+      "Firmware Revision=\"2.0.2\""
+     ]
+    },
+    {
+     "type": "Switch",
+     "subtype": "0",
+     "name": "HmIP-BSL",
+     "chars": [
+      "Name=\"HmIP-BSL\"",
+      "On=false"
+     ]
+    }
+   ]
+  }
+ ],
+ "HmIP-BSL/Valve/subs": [
+  "HmIP-RF.VCU6985973:0.UNREACH",
+  "HmIP-RF.VCU6985973:3.STATE"
+ ],
+ "HmIP-BSL/ValveIrrigation": [
+  {
+   "id": "d6fd1043-4a3f-4c8c-a101-f103e9610cde",
+   "name": "HmIP-BSL",
+   "services": [
+    {
+     "type": "AccessoryInformation",
+     "name": "",
+     "chars": [
+      "Identify=false",
+      "Manufacturer=\"eQ-3\"",
+      "Model=\"HmIP-BSL\"",
+      "Name=\"HmIP-BSL\"",
+      "Serial Number=\"VCU6985973\"",
+      "Firmware Revision=\"2.0.2\""
+     ]
+    },
+    {
+     "type": "Switch",
+     "subtype": "0",
+     "name": "HmIP-BSL",
+     "chars": [
+      "Name=\"HmIP-BSL\"",
+      "On=false"
+     ]
+    }
+   ]
+  }
+ ],
+ "HmIP-BSL/ValveIrrigation/subs": [
+  "HmIP-RF.VCU6985973:0.UNREACH",
+  "HmIP-RF.VCU6985973:3.STATE"
+ ],
+ "HmIP-BSL/undefined": [
+  {
+   "id": "d6fd1043-4a3f-4c8c-a101-f103e9610cde",
+   "name": "HmIP-BSL",
+   "services": [
+    {
+     "type": "AccessoryInformation",
+     "name": "",
+     "chars": [
+      "Identify=false",
+      "Manufacturer=\"eQ-3\"",
+      "Model=\"HmIP-BSL\"",
+      "Name=\"HmIP-BSL\"",
+      "Serial Number=\"VCU6985973\"",
+      "Firmware Revision=\"2.0.2\""
+     ]
+    },
+    {
+     "type": "Switch",
+     "subtype": "0",
+     "name": "HmIP-BSL",
+     "chars": [
+      "Name=\"HmIP-BSL\"",
+      "On=false"
+     ]
+    }
+   ]
+  }
+ ],
+ "HmIP-BSL/undefined/subs": [
+  "HmIP-RF.VCU6985973:0.UNREACH",
+  "HmIP-RF.VCU6985973:3.STATE"
+ ],
+ "HmIP-FSM16/Switch": [
+  {
+   "id": "6901f7f8-9c2f-4eac-871c-35f4cf7f8af9",
+   "name": "HmIP-FSM16",
+   "services": [
+    {
+     "type": "AccessoryInformation",
+     "name": "",
+     "chars": [
+      "Identify=false",
+      "Manufacturer=\"eQ-3\"",
+      "Model=\"HmIP-FSM16\"",
+      "Name=\"HmIP-FSM16\"",
+      "Serial Number=\"VCU4070501\"",
+      "Firmware Revision=\"1.18.20\""
+     ]
+    },
+    {
+     "type": "Switch",
+     "subtype": "0",
+     "name": "",
+     "chars": [
+      "On=false"
+     ]
+    }
+   ]
+  }
+ ],
+ "HmIP-FSM16/Switch/subs": [
+  "HmIP-RF.VCU4070501:0.UNREACH",
+  "HmIP-RF.VCU4070501:1.STATE"
+ ],
+ "HmIP-FSM16/Outlet": [
+  {
+   "id": "6901f7f8-9c2f-4eac-871c-35f4cf7f8af9",
+   "name": "HmIP-FSM16",
+   "services": [
+    {
+     "type": "AccessoryInformation",
+     "name": "",
+     "chars": [
+      "Identify=false",
+      "Manufacturer=\"eQ-3\"",
+      "Model=\"HmIP-FSM16\"",
+      "Name=\"HmIP-FSM16\"",
+      "Serial Number=\"VCU4070501\"",
+      "Firmware Revision=\"1.18.20\""
+     ]
+    },
+    {
+     "type": "Outlet",
+     "subtype": "Outlet0",
+     "name": "",
+     "chars": [
+      "On=false"
+     ]
+    }
+   ]
+  }
+ ],
+ "HmIP-FSM16/Outlet/subs": [
+  "HmIP-RF.VCU4070501:0.UNREACH",
+  "HmIP-RF.VCU4070501:1.STATE"
+ ],
+ "HmIP-FSM16/Lightbulb": [
+  {
+   "id": "6901f7f8-9c2f-4eac-871c-35f4cf7f8af9",
+   "name": "HmIP-FSM16",
+   "services": [
+    {
+     "type": "AccessoryInformation",
+     "name": "",
+     "chars": [
+      "Identify=false",
+      "Manufacturer=\"eQ-3\"",
+      "Model=\"HmIP-FSM16\"",
+      "Name=\"HmIP-FSM16\"",
+      "Serial Number=\"VCU4070501\"",
+      "Firmware Revision=\"1.18.20\""
+     ]
+    },
+    {
+     "type": "Lightbulb",
+     "subtype": "Lightbulb0",
+     "name": "",
+     "chars": [
+      "On=false"
+     ]
+    }
+   ]
+  }
+ ],
+ "HmIP-FSM16/Lightbulb/subs": [
+  "HmIP-RF.VCU4070501:0.UNREACH",
+  "HmIP-RF.VCU4070501:1.STATE"
+ ],
+ "HmIP-FSM16/Fan": [
+  {
+   "id": "6901f7f8-9c2f-4eac-871c-35f4cf7f8af9",
+   "name": "HmIP-FSM16",
+   "services": [
+    {
+     "type": "AccessoryInformation",
+     "name": "",
+     "chars": [
+      "Identify=false",
+      "Manufacturer=\"eQ-3\"",
+      "Model=\"HmIP-FSM16\"",
+      "Name=\"HmIP-FSM16\"",
+      "Serial Number=\"VCU4070501\"",
+      "Firmware Revision=\"1.18.20\""
+     ]
+    },
+    {
+     "type": "Fan",
+     "subtype": "Fan0",
+     "name": "",
+     "chars": [
+      "On=false"
+     ]
+    }
+   ]
+  }
+ ],
+ "HmIP-FSM16/Fan/subs": [
+  "HmIP-RF.VCU4070501:0.UNREACH",
+  "HmIP-RF.VCU4070501:1.STATE"
+ ],
+ "HmIP-FSM16/Valve": [
+  {
+   "id": "6901f7f8-9c2f-4eac-871c-35f4cf7f8af9",
+   "name": "HmIP-FSM16",
+   "services": [
+    {
+     "type": "AccessoryInformation",
+     "name": "",
+     "chars": [
+      "Identify=false",
+      "Manufacturer=\"eQ-3\"",
+      "Model=\"HmIP-FSM16\"",
+      "Name=\"HmIP-FSM16\"",
+      "Serial Number=\"VCU4070501\"",
+      "Firmware Revision=\"1.18.20\""
+     ]
+    },
+    {
+     "type": "Valve",
+     "subtype": "Valve0",
+     "name": "",
+     "chars": [
+      "Active=0",
+      "In Use=0",
+      "Valve Type=0"
+     ]
+    }
+   ]
+  }
+ ],
+ "HmIP-FSM16/Valve/subs": [
+  "HmIP-RF.VCU4070501:0.UNREACH",
+  "HmIP-RF.VCU4070501:1.STATE",
+  "HmIP-RF.VCU4070501:1.STATE"
+ ],
+ "HmIP-FSM16/ValveIrrigation": [
+  {
+   "id": "6901f7f8-9c2f-4eac-871c-35f4cf7f8af9",
+   "name": "HmIP-FSM16",
+   "services": [
+    {
+     "type": "AccessoryInformation",
+     "name": "",
+     "chars": [
+      "Identify=false",
+      "Manufacturer=\"eQ-3\"",
+      "Model=\"HmIP-FSM16\"",
+      "Name=\"HmIP-FSM16\"",
+      "Serial Number=\"VCU4070501\"",
+      "Firmware Revision=\"1.18.20\""
+     ]
+    },
+    {
+     "type": "Valve",
+     "subtype": "ValveIrrigation0",
+     "name": "",
+     "chars": [
+      "Active=0",
+      "In Use=0",
+      "Valve Type=1"
+     ]
+    }
+   ]
+  }
+ ],
+ "HmIP-FSM16/ValveIrrigation/subs": [
+  "HmIP-RF.VCU4070501:0.UNREACH",
+  "HmIP-RF.VCU4070501:1.STATE",
+  "HmIP-RF.VCU4070501:1.STATE"
+ ],
+ "HmIP-FSM16/undefined": [
+  {
+   "id": "6901f7f8-9c2f-4eac-871c-35f4cf7f8af9",
+   "name": "HmIP-FSM16",
+   "services": [
+    {
+     "type": "AccessoryInformation",
+     "name": "",
+     "chars": [
+      "Identify=false",
+      "Manufacturer=\"eQ-3\"",
+      "Model=\"HmIP-FSM16\"",
+      "Name=\"HmIP-FSM16\"",
+      "Serial Number=\"VCU4070501\"",
+      "Firmware Revision=\"1.18.20\""
+     ]
+    },
+    {
+     "type": "Outlet",
+     "subtype": "Outlet0",
+     "name": "",
+     "chars": [
+      "On=false"
+     ]
+    }
+   ]
+  }
+ ],
+ "HmIP-FSM16/undefined/subs": [
+  "HmIP-RF.VCU4070501:0.UNREACH",
+  "HmIP-RF.VCU4070501:1.STATE"
+ ],
+ "HMIP-PSM/Switch": [
+  {
+   "id": "7f236fea-39ca-4224-91a8-05cb6c91cf24",
+   "name": "HMIP-PSM",
+   "services": [
+    {
+     "type": "AccessoryInformation",
+     "name": "",
+     "chars": [
+      "Identify=false",
+      "Manufacturer=\"eQ-3\"",
+      "Model=\"HMIP-PSM\"",
+      "Name=\"HMIP-PSM\"",
+      "Serial Number=\"VCU3941846\"",
+      "Firmware Revision=\"2.6.2\""
+     ]
+    },
+    {
+     "type": "Switch",
+     "subtype": "Switch0",
+     "name": "",
+     "chars": [
+      "On=false"
+     ]
+    }
+   ]
+  }
+ ],
+ "HMIP-PSM/Switch/subs": [
+  "HmIP-RF.VCU3941846:0.UNREACH",
+  "HmIP-RF.VCU3941846:2.STATE"
+ ],
+ "HMIP-PSM/Outlet": [
+  {
+   "id": "7f236fea-39ca-4224-91a8-05cb6c91cf24",
+   "name": "HMIP-PSM",
+   "services": [
+    {
+     "type": "AccessoryInformation",
+     "name": "",
+     "chars": [
+      "Identify=false",
+      "Manufacturer=\"eQ-3\"",
+      "Model=\"HMIP-PSM\"",
+      "Name=\"HMIP-PSM\"",
+      "Serial Number=\"VCU3941846\"",
+      "Firmware Revision=\"2.6.2\""
+     ]
+    },
+    {
+     "type": "Outlet",
+     "subtype": "0",
+     "name": "",
+     "chars": [
+      "On=false",
+      "Outlet In Use=false"
+     ]
+    }
+   ]
+  }
+ ],
+ "HMIP-PSM/Outlet/subs": [
+  "HmIP-RF.VCU3941846:0.UNREACH",
+  "HmIP-RF.VCU3941846:2.STATE",
+  "HmIP-RF.VCU3941846:6.POWER"
+ ],
+ "HMIP-PSM/Lightbulb": [
+  {
+   "id": "7f236fea-39ca-4224-91a8-05cb6c91cf24",
+   "name": "HMIP-PSM",
+   "services": [
+    {
+     "type": "AccessoryInformation",
+     "name": "",
+     "chars": [
+      "Identify=false",
+      "Manufacturer=\"eQ-3\"",
+      "Model=\"HMIP-PSM\"",
+      "Name=\"HMIP-PSM\"",
+      "Serial Number=\"VCU3941846\"",
+      "Firmware Revision=\"2.6.2\""
+     ]
+    },
+    {
+     "type": "Lightbulb",
+     "subtype": "Lightbulb0",
+     "name": "",
+     "chars": [
+      "On=false"
+     ]
+    }
+   ]
+  }
+ ],
+ "HMIP-PSM/Lightbulb/subs": [
+  "HmIP-RF.VCU3941846:0.UNREACH",
+  "HmIP-RF.VCU3941846:2.STATE"
+ ],
+ "HMIP-PSM/Fan": [
+  {
+   "id": "7f236fea-39ca-4224-91a8-05cb6c91cf24",
+   "name": "HMIP-PSM",
+   "services": [
+    {
+     "type": "AccessoryInformation",
+     "name": "",
+     "chars": [
+      "Identify=false",
+      "Manufacturer=\"eQ-3\"",
+      "Model=\"HMIP-PSM\"",
+      "Name=\"HMIP-PSM\"",
+      "Serial Number=\"VCU3941846\"",
+      "Firmware Revision=\"2.6.2\""
+     ]
+    },
+    {
+     "type": "Fan",
+     "subtype": "Fan0",
+     "name": "",
+     "chars": [
+      "On=false"
+     ]
+    }
+   ]
+  }
+ ],
+ "HMIP-PSM/Fan/subs": [
+  "HmIP-RF.VCU3941846:0.UNREACH",
+  "HmIP-RF.VCU3941846:2.STATE"
+ ],
+ "HMIP-PSM/Valve": [
+  {
+   "id": "7f236fea-39ca-4224-91a8-05cb6c91cf24",
+   "name": "HMIP-PSM",
+   "services": [
+    {
+     "type": "AccessoryInformation",
+     "name": "",
+     "chars": [
+      "Identify=false",
+      "Manufacturer=\"eQ-3\"",
+      "Model=\"HMIP-PSM\"",
+      "Name=\"HMIP-PSM\"",
+      "Serial Number=\"VCU3941846\"",
+      "Firmware Revision=\"2.6.2\""
+     ]
+    },
+    {
+     "type": "Valve",
+     "subtype": "Valve0",
+     "name": "",
+     "chars": [
+      "Active=0",
+      "In Use=0",
+      "Valve Type=0"
+     ]
+    }
+   ]
+  }
+ ],
+ "HMIP-PSM/Valve/subs": [
+  "HmIP-RF.VCU3941846:0.UNREACH",
+  "HmIP-RF.VCU3941846:2.STATE",
+  "HmIP-RF.VCU3941846:2.STATE"
+ ],
+ "HMIP-PSM/ValveIrrigation": [
+  {
+   "id": "7f236fea-39ca-4224-91a8-05cb6c91cf24",
+   "name": "HMIP-PSM",
+   "services": [
+    {
+     "type": "AccessoryInformation",
+     "name": "",
+     "chars": [
+      "Identify=false",
+      "Manufacturer=\"eQ-3\"",
+      "Model=\"HMIP-PSM\"",
+      "Name=\"HMIP-PSM\"",
+      "Serial Number=\"VCU3941846\"",
+      "Firmware Revision=\"2.6.2\""
+     ]
+    },
+    {
+     "type": "Valve",
+     "subtype": "ValveIrrigation0",
+     "name": "",
+     "chars": [
+      "Active=0",
+      "In Use=0",
+      "Valve Type=1"
+     ]
+    }
+   ]
+  }
+ ],
+ "HMIP-PSM/ValveIrrigation/subs": [
+  "HmIP-RF.VCU3941846:0.UNREACH",
+  "HmIP-RF.VCU3941846:2.STATE",
+  "HmIP-RF.VCU3941846:2.STATE"
+ ],
+ "HMIP-PSM/undefined": [
+  {
+   "id": "7f236fea-39ca-4224-91a8-05cb6c91cf24",
+   "name": "HMIP-PSM",
+   "services": [
+    {
+     "type": "AccessoryInformation",
+     "name": "",
+     "chars": [
+      "Identify=false",
+      "Manufacturer=\"eQ-3\"",
+      "Model=\"HMIP-PSM\"",
+      "Name=\"HMIP-PSM\"",
+      "Serial Number=\"VCU3941846\"",
+      "Firmware Revision=\"2.6.2\""
+     ]
+    },
+    {
+     "type": "Outlet",
+     "subtype": "0",
+     "name": "",
+     "chars": [
+      "On=false",
+      "Outlet In Use=false"
+     ]
+    }
+   ]
+  }
+ ],
+ "HMIP-PSM/undefined/subs": [
+  "HmIP-RF.VCU3941846:0.UNREACH",
+  "HmIP-RF.VCU3941846:2.STATE",
+  "HmIP-RF.VCU3941846:6.POWER"
+ ],
+ "HMIP-PS/Switch": [
+  {
+   "id": "b743e8f5-634d-418d-9fed-cbb93687ed09",
+   "name": "HMIP-PS",
+   "services": [
+    {
+     "type": "AccessoryInformation",
+     "name": "",
+     "chars": [
+      "Identify=false",
+      "Manufacturer=\"eQ-3\"",
+      "Model=\"HMIP-PS\"",
+      "Name=\"HMIP-PS\"",
+      "Serial Number=\"VCU1366171\"",
+      "Firmware Revision=\"2.6.2\""
+     ]
+    },
+    {
+     "type": "Switch",
+     "subtype": "Switch0",
+     "name": "",
+     "chars": [
+      "On=false"
+     ]
+    }
+   ]
+  }
+ ],
+ "HMIP-PS/Switch/subs": [
+  "HmIP-RF.VCU1366171:0.UNREACH",
+  "HmIP-RF.VCU1366171:2.STATE"
+ ],
+ "HMIP-PS/Outlet": [
+  {
+   "id": "b743e8f5-634d-418d-9fed-cbb93687ed09",
+   "name": "HMIP-PS",
+   "services": [
+    {
+     "type": "AccessoryInformation",
+     "name": "",
+     "chars": [
+      "Identify=false",
+      "Manufacturer=\"eQ-3\"",
+      "Model=\"HMIP-PS\"",
+      "Name=\"HMIP-PS\"",
+      "Serial Number=\"VCU1366171\"",
+      "Firmware Revision=\"2.6.2\""
+     ]
+    },
+    {
+     "type": "Outlet",
+     "subtype": "0",
+     "name": "",
+     "chars": [
+      "On=false"
+     ]
+    }
+   ]
+  }
+ ],
+ "HMIP-PS/Outlet/subs": [
+  "HmIP-RF.VCU1366171:0.UNREACH",
+  "HmIP-RF.VCU1366171:2.STATE"
+ ],
+ "HMIP-PS/Lightbulb": [
+  {
+   "id": "b743e8f5-634d-418d-9fed-cbb93687ed09",
+   "name": "HMIP-PS",
+   "services": [
+    {
+     "type": "AccessoryInformation",
+     "name": "",
+     "chars": [
+      "Identify=false",
+      "Manufacturer=\"eQ-3\"",
+      "Model=\"HMIP-PS\"",
+      "Name=\"HMIP-PS\"",
+      "Serial Number=\"VCU1366171\"",
+      "Firmware Revision=\"2.6.2\""
+     ]
+    },
+    {
+     "type": "Lightbulb",
+     "subtype": "Lightbulb0",
+     "name": "",
+     "chars": [
+      "On=false"
+     ]
+    }
+   ]
+  }
+ ],
+ "HMIP-PS/Lightbulb/subs": [
+  "HmIP-RF.VCU1366171:0.UNREACH",
+  "HmIP-RF.VCU1366171:2.STATE"
+ ],
+ "HMIP-PS/Fan": [
+  {
+   "id": "b743e8f5-634d-418d-9fed-cbb93687ed09",
+   "name": "HMIP-PS",
+   "services": [
+    {
+     "type": "AccessoryInformation",
+     "name": "",
+     "chars": [
+      "Identify=false",
+      "Manufacturer=\"eQ-3\"",
+      "Model=\"HMIP-PS\"",
+      "Name=\"HMIP-PS\"",
+      "Serial Number=\"VCU1366171\"",
+      "Firmware Revision=\"2.6.2\""
+     ]
+    },
+    {
+     "type": "Fan",
+     "subtype": "Fan0",
+     "name": "",
+     "chars": [
+      "On=false"
+     ]
+    }
+   ]
+  }
+ ],
+ "HMIP-PS/Fan/subs": [
+  "HmIP-RF.VCU1366171:0.UNREACH",
+  "HmIP-RF.VCU1366171:2.STATE"
+ ],
+ "HMIP-PS/Valve": [
+  {
+   "id": "b743e8f5-634d-418d-9fed-cbb93687ed09",
+   "name": "HMIP-PS",
+   "services": [
+    {
+     "type": "AccessoryInformation",
+     "name": "",
+     "chars": [
+      "Identify=false",
+      "Manufacturer=\"eQ-3\"",
+      "Model=\"HMIP-PS\"",
+      "Name=\"HMIP-PS\"",
+      "Serial Number=\"VCU1366171\"",
+      "Firmware Revision=\"2.6.2\""
+     ]
+    },
+    {
+     "type": "Valve",
+     "subtype": "Valve0",
+     "name": "",
+     "chars": [
+      "Active=0",
+      "In Use=0",
+      "Valve Type=0"
+     ]
+    }
+   ]
+  }
+ ],
+ "HMIP-PS/Valve/subs": [
+  "HmIP-RF.VCU1366171:0.UNREACH",
+  "HmIP-RF.VCU1366171:2.STATE",
+  "HmIP-RF.VCU1366171:2.STATE"
+ ],
+ "HMIP-PS/ValveIrrigation": [
+  {
+   "id": "b743e8f5-634d-418d-9fed-cbb93687ed09",
+   "name": "HMIP-PS",
+   "services": [
+    {
+     "type": "AccessoryInformation",
+     "name": "",
+     "chars": [
+      "Identify=false",
+      "Manufacturer=\"eQ-3\"",
+      "Model=\"HMIP-PS\"",
+      "Name=\"HMIP-PS\"",
+      "Serial Number=\"VCU1366171\"",
+      "Firmware Revision=\"2.6.2\""
+     ]
+    },
+    {
+     "type": "Valve",
+     "subtype": "ValveIrrigation0",
+     "name": "",
+     "chars": [
+      "Active=0",
+      "In Use=0",
+      "Valve Type=1"
+     ]
+    }
+   ]
+  }
+ ],
+ "HMIP-PS/ValveIrrigation/subs": [
+  "HmIP-RF.VCU1366171:0.UNREACH",
+  "HmIP-RF.VCU1366171:2.STATE",
+  "HmIP-RF.VCU1366171:2.STATE"
+ ],
+ "HMIP-PS/undefined": [
+  {
+   "id": "b743e8f5-634d-418d-9fed-cbb93687ed09",
+   "name": "HMIP-PS",
+   "services": [
+    {
+     "type": "AccessoryInformation",
+     "name": "",
+     "chars": [
+      "Identify=false",
+      "Manufacturer=\"eQ-3\"",
+      "Model=\"HMIP-PS\"",
+      "Name=\"HMIP-PS\"",
+      "Serial Number=\"VCU1366171\"",
+      "Firmware Revision=\"2.6.2\""
+     ]
+    },
+    {
+     "type": "Outlet",
+     "subtype": "0",
+     "name": "",
+     "chars": [
+      "On=false"
+     ]
+    }
+   ]
+  }
+ ],
+ "HMIP-PS/undefined/subs": [
+  "HmIP-RF.VCU1366171:0.UNREACH",
+  "HmIP-RF.VCU1366171:2.STATE"
+ ],
+ "HmIP-PCBS/Switch": [
+  {
+   "id": "d0fd4a2c-9651-4556-9be8-252c064d64e8",
+   "name": "HmIP-PCBS",
+   "services": [
+    {
+     "type": "AccessoryInformation",
+     "name": "",
+     "chars": [
+      "Identify=false",
+      "Manufacturer=\"eQ-3\"",
+      "Model=\"HmIP-PCBS\"",
+      "Name=\"HmIP-PCBS\"",
+      "Serial Number=\"VCU3830359\"",
+      "Firmware Revision=\"2.10.2\""
+     ]
+    },
+    {
+     "type": "Switch",
+     "subtype": "0",
+     "name": "HmIP-PCBS",
+     "chars": [
+      "Name=\"HmIP-PCBS\"",
+      "On=false"
+     ]
+    }
+   ]
+  }
+ ],
+ "HmIP-PCBS/Switch/subs": [
+  "HmIP-RF.VCU3830359:0.UNREACH",
+  "HmIP-RF.VCU3830359:2.STATE"
+ ],
+ "HmIP-PCBS/Outlet": [
+  {
+   "id": "d0fd4a2c-9651-4556-9be8-252c064d64e8",
+   "name": "HmIP-PCBS",
+   "services": [
+    {
+     "type": "AccessoryInformation",
+     "name": "",
+     "chars": [
+      "Identify=false",
+      "Manufacturer=\"eQ-3\"",
+      "Model=\"HmIP-PCBS\"",
+      "Name=\"HmIP-PCBS\"",
+      "Serial Number=\"VCU3830359\"",
+      "Firmware Revision=\"2.10.2\""
+     ]
+    },
+    {
+     "type": "Switch",
+     "subtype": "0",
+     "name": "HmIP-PCBS",
+     "chars": [
+      "Name=\"HmIP-PCBS\"",
+      "On=false"
+     ]
+    }
+   ]
+  }
+ ],
+ "HmIP-PCBS/Outlet/subs": [
+  "HmIP-RF.VCU3830359:0.UNREACH",
+  "HmIP-RF.VCU3830359:2.STATE"
+ ],
+ "HmIP-PCBS/Lightbulb": [
+  {
+   "id": "d0fd4a2c-9651-4556-9be8-252c064d64e8",
+   "name": "HmIP-PCBS",
+   "services": [
+    {
+     "type": "AccessoryInformation",
+     "name": "",
+     "chars": [
+      "Identify=false",
+      "Manufacturer=\"eQ-3\"",
+      "Model=\"HmIP-PCBS\"",
+      "Name=\"HmIP-PCBS\"",
+      "Serial Number=\"VCU3830359\"",
+      "Firmware Revision=\"2.10.2\""
+     ]
+    },
+    {
+     "type": "Switch",
+     "subtype": "0",
+     "name": "HmIP-PCBS",
+     "chars": [
+      "Name=\"HmIP-PCBS\"",
+      "On=false"
+     ]
+    }
+   ]
+  }
+ ],
+ "HmIP-PCBS/Lightbulb/subs": [
+  "HmIP-RF.VCU3830359:0.UNREACH",
+  "HmIP-RF.VCU3830359:2.STATE"
+ ],
+ "HmIP-PCBS/Fan": [
+  {
+   "id": "d0fd4a2c-9651-4556-9be8-252c064d64e8",
+   "name": "HmIP-PCBS",
+   "services": [
+    {
+     "type": "AccessoryInformation",
+     "name": "",
+     "chars": [
+      "Identify=false",
+      "Manufacturer=\"eQ-3\"",
+      "Model=\"HmIP-PCBS\"",
+      "Name=\"HmIP-PCBS\"",
+      "Serial Number=\"VCU3830359\"",
+      "Firmware Revision=\"2.10.2\""
+     ]
+    },
+    {
+     "type": "Switch",
+     "subtype": "0",
+     "name": "HmIP-PCBS",
+     "chars": [
+      "Name=\"HmIP-PCBS\"",
+      "On=false"
+     ]
+    }
+   ]
+  }
+ ],
+ "HmIP-PCBS/Fan/subs": [
+  "HmIP-RF.VCU3830359:0.UNREACH",
+  "HmIP-RF.VCU3830359:2.STATE"
+ ],
+ "HmIP-PCBS/Valve": [
+  {
+   "id": "d0fd4a2c-9651-4556-9be8-252c064d64e8",
+   "name": "HmIP-PCBS",
+   "services": [
+    {
+     "type": "AccessoryInformation",
+     "name": "",
+     "chars": [
+      "Identify=false",
+      "Manufacturer=\"eQ-3\"",
+      "Model=\"HmIP-PCBS\"",
+      "Name=\"HmIP-PCBS\"",
+      "Serial Number=\"VCU3830359\"",
+      "Firmware Revision=\"2.10.2\""
+     ]
+    },
+    {
+     "type": "Switch",
+     "subtype": "0",
+     "name": "HmIP-PCBS",
+     "chars": [
+      "Name=\"HmIP-PCBS\"",
+      "On=false"
+     ]
+    }
+   ]
+  }
+ ],
+ "HmIP-PCBS/Valve/subs": [
+  "HmIP-RF.VCU3830359:0.UNREACH",
+  "HmIP-RF.VCU3830359:2.STATE"
+ ],
+ "HmIP-PCBS/ValveIrrigation": [
+  {
+   "id": "d0fd4a2c-9651-4556-9be8-252c064d64e8",
+   "name": "HmIP-PCBS",
+   "services": [
+    {
+     "type": "AccessoryInformation",
+     "name": "",
+     "chars": [
+      "Identify=false",
+      "Manufacturer=\"eQ-3\"",
+      "Model=\"HmIP-PCBS\"",
+      "Name=\"HmIP-PCBS\"",
+      "Serial Number=\"VCU3830359\"",
+      "Firmware Revision=\"2.10.2\""
+     ]
+    },
+    {
+     "type": "Switch",
+     "subtype": "0",
+     "name": "HmIP-PCBS",
+     "chars": [
+      "Name=\"HmIP-PCBS\"",
+      "On=false"
+     ]
+    }
+   ]
+  }
+ ],
+ "HmIP-PCBS/ValveIrrigation/subs": [
+  "HmIP-RF.VCU3830359:0.UNREACH",
+  "HmIP-RF.VCU3830359:2.STATE"
+ ],
+ "HmIP-PCBS/undefined": [
+  {
+   "id": "d0fd4a2c-9651-4556-9be8-252c064d64e8",
+   "name": "HmIP-PCBS",
+   "services": [
+    {
+     "type": "AccessoryInformation",
+     "name": "",
+     "chars": [
+      "Identify=false",
+      "Manufacturer=\"eQ-3\"",
+      "Model=\"HmIP-PCBS\"",
+      "Name=\"HmIP-PCBS\"",
+      "Serial Number=\"VCU3830359\"",
+      "Firmware Revision=\"2.10.2\""
+     ]
+    },
+    {
+     "type": "Switch",
+     "subtype": "0",
+     "name": "HmIP-PCBS",
+     "chars": [
+      "Name=\"HmIP-PCBS\"",
+      "On=false"
+     ]
+    }
+   ]
+  }
+ ],
+ "HmIP-PCBS/undefined/subs": [
+  "HmIP-RF.VCU3830359:0.UNREACH",
+  "HmIP-RF.VCU3830359:2.STATE"
+ ],
+ "HmIP-PCBS-BAT/Switch": [
+  {
+   "id": "2dccab5d-2918-4378-8c36-988cfea3b375",
+   "name": "HmIP-PCBS-BAT",
+   "services": [
+    {
+     "type": "AccessoryInformation",
+     "name": "",
+     "chars": [
+      "Identify=false",
+      "Manufacturer=\"eQ-3\"",
+      "Model=\"HmIP-PCBS-BAT\"",
+      "Name=\"HmIP-PCBS-BAT\"",
+      "Serial Number=\"VCU9341719\"",
+      "Firmware Revision=\"1.6.4\""
+     ]
+    },
+    {
+     "type": "Switch",
+     "subtype": "0",
+     "name": "HmIP-PCBS-BAT",
+     "chars": [
+      "Name=\"HmIP-PCBS-BAT\"",
+      "On=false"
+     ]
+    },
+    {
+     "type": "Battery",
+     "subtype": "1",
+     "name": "HmIP-PCBS-BAT",
+     "chars": [
+      "Name=\"HmIP-PCBS-BAT\"",
+      "Status Low Battery=0",
+      "Battery Level=0",
+      "Charging State=2"
+     ]
+    }
+   ]
+  }
+ ],
+ "HmIP-PCBS-BAT/Switch/subs": [
+  "HmIP-RF.VCU9341719:0.LOW_BAT",
+  "HmIP-RF.VCU9341719:0.OPERATING_VOLTAGE",
+  "HmIP-RF.VCU9341719:0.UNREACH",
+  "HmIP-RF.VCU9341719:0.UNREACH",
+  "HmIP-RF.VCU9341719:2.STATE"
+ ],
+ "HmIP-PCBS-BAT/Outlet": [
+  {
+   "id": "2dccab5d-2918-4378-8c36-988cfea3b375",
+   "name": "HmIP-PCBS-BAT",
+   "services": [
+    {
+     "type": "AccessoryInformation",
+     "name": "",
+     "chars": [
+      "Identify=false",
+      "Manufacturer=\"eQ-3\"",
+      "Model=\"HmIP-PCBS-BAT\"",
+      "Name=\"HmIP-PCBS-BAT\"",
+      "Serial Number=\"VCU9341719\"",
+      "Firmware Revision=\"1.6.4\""
+     ]
+    },
+    {
+     "type": "Switch",
+     "subtype": "0",
+     "name": "HmIP-PCBS-BAT",
+     "chars": [
+      "Name=\"HmIP-PCBS-BAT\"",
+      "On=false"
+     ]
+    },
+    {
+     "type": "Battery",
+     "subtype": "1",
+     "name": "HmIP-PCBS-BAT",
+     "chars": [
+      "Name=\"HmIP-PCBS-BAT\"",
+      "Status Low Battery=0",
+      "Battery Level=0",
+      "Charging State=2"
+     ]
+    }
+   ]
+  }
+ ],
+ "HmIP-PCBS-BAT/Outlet/subs": [
+  "HmIP-RF.VCU9341719:0.LOW_BAT",
+  "HmIP-RF.VCU9341719:0.OPERATING_VOLTAGE",
+  "HmIP-RF.VCU9341719:0.UNREACH",
+  "HmIP-RF.VCU9341719:0.UNREACH",
+  "HmIP-RF.VCU9341719:2.STATE"
+ ],
+ "HmIP-PCBS-BAT/Lightbulb": [
+  {
+   "id": "2dccab5d-2918-4378-8c36-988cfea3b375",
+   "name": "HmIP-PCBS-BAT",
+   "services": [
+    {
+     "type": "AccessoryInformation",
+     "name": "",
+     "chars": [
+      "Identify=false",
+      "Manufacturer=\"eQ-3\"",
+      "Model=\"HmIP-PCBS-BAT\"",
+      "Name=\"HmIP-PCBS-BAT\"",
+      "Serial Number=\"VCU9341719\"",
+      "Firmware Revision=\"1.6.4\""
+     ]
+    },
+    {
+     "type": "Switch",
+     "subtype": "0",
+     "name": "HmIP-PCBS-BAT",
+     "chars": [
+      "Name=\"HmIP-PCBS-BAT\"",
+      "On=false"
+     ]
+    },
+    {
+     "type": "Battery",
+     "subtype": "1",
+     "name": "HmIP-PCBS-BAT",
+     "chars": [
+      "Name=\"HmIP-PCBS-BAT\"",
+      "Status Low Battery=0",
+      "Battery Level=0",
+      "Charging State=2"
+     ]
+    }
+   ]
+  }
+ ],
+ "HmIP-PCBS-BAT/Lightbulb/subs": [
+  "HmIP-RF.VCU9341719:0.LOW_BAT",
+  "HmIP-RF.VCU9341719:0.OPERATING_VOLTAGE",
+  "HmIP-RF.VCU9341719:0.UNREACH",
+  "HmIP-RF.VCU9341719:0.UNREACH",
+  "HmIP-RF.VCU9341719:2.STATE"
+ ],
+ "HmIP-PCBS-BAT/Fan": [
+  {
+   "id": "2dccab5d-2918-4378-8c36-988cfea3b375",
+   "name": "HmIP-PCBS-BAT",
+   "services": [
+    {
+     "type": "AccessoryInformation",
+     "name": "",
+     "chars": [
+      "Identify=false",
+      "Manufacturer=\"eQ-3\"",
+      "Model=\"HmIP-PCBS-BAT\"",
+      "Name=\"HmIP-PCBS-BAT\"",
+      "Serial Number=\"VCU9341719\"",
+      "Firmware Revision=\"1.6.4\""
+     ]
+    },
+    {
+     "type": "Switch",
+     "subtype": "0",
+     "name": "HmIP-PCBS-BAT",
+     "chars": [
+      "Name=\"HmIP-PCBS-BAT\"",
+      "On=false"
+     ]
+    },
+    {
+     "type": "Battery",
+     "subtype": "1",
+     "name": "HmIP-PCBS-BAT",
+     "chars": [
+      "Name=\"HmIP-PCBS-BAT\"",
+      "Status Low Battery=0",
+      "Battery Level=0",
+      "Charging State=2"
+     ]
+    }
+   ]
+  }
+ ],
+ "HmIP-PCBS-BAT/Fan/subs": [
+  "HmIP-RF.VCU9341719:0.LOW_BAT",
+  "HmIP-RF.VCU9341719:0.OPERATING_VOLTAGE",
+  "HmIP-RF.VCU9341719:0.UNREACH",
+  "HmIP-RF.VCU9341719:0.UNREACH",
+  "HmIP-RF.VCU9341719:2.STATE"
+ ],
+ "HmIP-PCBS-BAT/Valve": [
+  {
+   "id": "2dccab5d-2918-4378-8c36-988cfea3b375",
+   "name": "HmIP-PCBS-BAT",
+   "services": [
+    {
+     "type": "AccessoryInformation",
+     "name": "",
+     "chars": [
+      "Identify=false",
+      "Manufacturer=\"eQ-3\"",
+      "Model=\"HmIP-PCBS-BAT\"",
+      "Name=\"HmIP-PCBS-BAT\"",
+      "Serial Number=\"VCU9341719\"",
+      "Firmware Revision=\"1.6.4\""
+     ]
+    },
+    {
+     "type": "Switch",
+     "subtype": "0",
+     "name": "HmIP-PCBS-BAT",
+     "chars": [
+      "Name=\"HmIP-PCBS-BAT\"",
+      "On=false"
+     ]
+    },
+    {
+     "type": "Battery",
+     "subtype": "1",
+     "name": "HmIP-PCBS-BAT",
+     "chars": [
+      "Name=\"HmIP-PCBS-BAT\"",
+      "Status Low Battery=0",
+      "Battery Level=0",
+      "Charging State=2"
+     ]
+    }
+   ]
+  }
+ ],
+ "HmIP-PCBS-BAT/Valve/subs": [
+  "HmIP-RF.VCU9341719:0.LOW_BAT",
+  "HmIP-RF.VCU9341719:0.OPERATING_VOLTAGE",
+  "HmIP-RF.VCU9341719:0.UNREACH",
+  "HmIP-RF.VCU9341719:0.UNREACH",
+  "HmIP-RF.VCU9341719:2.STATE"
+ ],
+ "HmIP-PCBS-BAT/ValveIrrigation": [
+  {
+   "id": "2dccab5d-2918-4378-8c36-988cfea3b375",
+   "name": "HmIP-PCBS-BAT",
+   "services": [
+    {
+     "type": "AccessoryInformation",
+     "name": "",
+     "chars": [
+      "Identify=false",
+      "Manufacturer=\"eQ-3\"",
+      "Model=\"HmIP-PCBS-BAT\"",
+      "Name=\"HmIP-PCBS-BAT\"",
+      "Serial Number=\"VCU9341719\"",
+      "Firmware Revision=\"1.6.4\""
+     ]
+    },
+    {
+     "type": "Switch",
+     "subtype": "0",
+     "name": "HmIP-PCBS-BAT",
+     "chars": [
+      "Name=\"HmIP-PCBS-BAT\"",
+      "On=false"
+     ]
+    },
+    {
+     "type": "Battery",
+     "subtype": "1",
+     "name": "HmIP-PCBS-BAT",
+     "chars": [
+      "Name=\"HmIP-PCBS-BAT\"",
+      "Status Low Battery=0",
+      "Battery Level=0",
+      "Charging State=2"
+     ]
+    }
+   ]
+  }
+ ],
+ "HmIP-PCBS-BAT/ValveIrrigation/subs": [
+  "HmIP-RF.VCU9341719:0.LOW_BAT",
+  "HmIP-RF.VCU9341719:0.OPERATING_VOLTAGE",
+  "HmIP-RF.VCU9341719:0.UNREACH",
+  "HmIP-RF.VCU9341719:0.UNREACH",
+  "HmIP-RF.VCU9341719:2.STATE"
+ ],
+ "HmIP-PCBS-BAT/undefined": [
+  {
+   "id": "2dccab5d-2918-4378-8c36-988cfea3b375",
+   "name": "HmIP-PCBS-BAT",
+   "services": [
+    {
+     "type": "AccessoryInformation",
+     "name": "",
+     "chars": [
+      "Identify=false",
+      "Manufacturer=\"eQ-3\"",
+      "Model=\"HmIP-PCBS-BAT\"",
+      "Name=\"HmIP-PCBS-BAT\"",
+      "Serial Number=\"VCU9341719\"",
+      "Firmware Revision=\"1.6.4\""
+     ]
+    },
+    {
+     "type": "Switch",
+     "subtype": "0",
+     "name": "HmIP-PCBS-BAT",
+     "chars": [
+      "Name=\"HmIP-PCBS-BAT\"",
+      "On=false"
+     ]
+    },
+    {
+     "type": "Battery",
+     "subtype": "1",
+     "name": "HmIP-PCBS-BAT",
+     "chars": [
+      "Name=\"HmIP-PCBS-BAT\"",
+      "Status Low Battery=0",
+      "Battery Level=0",
+      "Charging State=2"
+     ]
+    }
+   ]
+  }
+ ],
+ "HmIP-PCBS-BAT/undefined/subs": [
+  "HmIP-RF.VCU9341719:0.LOW_BAT",
+  "HmIP-RF.VCU9341719:0.OPERATING_VOLTAGE",
+  "HmIP-RF.VCU9341719:0.UNREACH",
+  "HmIP-RF.VCU9341719:0.UNREACH",
+  "HmIP-RF.VCU9341719:2.STATE"
+ ],
+ "HmIP-PCBS2/Switch": [
+  {
+   "id": "1a0fca25-f146-4b21-bf69-6f5e808e8e3a",
+   "name": "HmIP-PCBS2",
+   "services": [
+    {
+     "type": "AccessoryInformation",
+     "name": "",
+     "chars": [
+      "Identify=false",
+      "Manufacturer=\"eQ-3\"",
+      "Model=\"HmIP-PCBS2\"",
+      "Name=\"HmIP-PCBS2\"",
+      "Serial Number=\"VCU8775962\"",
+      "Firmware Revision=\"1.10.10\""
+     ]
+    },
+    {
+     "type": "Switch",
+     "subtype": "0",
+     "name": "HmIP-PCBS2 4",
+     "chars": [
+      "Name=\"HmIP-PCBS2 4\"",
+      "On=false"
+     ]
+    },
+    {
+     "type": "Switch",
+     "subtype": "1",
+     "name": "HmIP-PCBS2 8",
+     "chars": [
+      "Name=\"HmIP-PCBS2 8\"",
+      "On=false"
+     ]
+    }
+   ]
+  }
+ ],
+ "HmIP-PCBS2/Switch/subs": [
+  "HmIP-RF.VCU8775962:0.UNREACH",
+  "HmIP-RF.VCU8775962:0.UNREACH",
+  "HmIP-RF.VCU8775962:3.STATE",
+  "HmIP-RF.VCU8775962:7.STATE"
+ ],
+ "HmIP-PCBS2/Outlet": [
+  {
+   "id": "1a0fca25-f146-4b21-bf69-6f5e808e8e3a",
+   "name": "HmIP-PCBS2",
+   "services": [
+    {
+     "type": "AccessoryInformation",
+     "name": "",
+     "chars": [
+      "Identify=false",
+      "Manufacturer=\"eQ-3\"",
+      "Model=\"HmIP-PCBS2\"",
+      "Name=\"HmIP-PCBS2\"",
+      "Serial Number=\"VCU8775962\"",
+      "Firmware Revision=\"1.10.10\""
+     ]
+    },
+    {
+     "type": "Switch",
+     "subtype": "0",
+     "name": "HmIP-PCBS2 4",
+     "chars": [
+      "Name=\"HmIP-PCBS2 4\"",
+      "On=false"
+     ]
+    },
+    {
+     "type": "Switch",
+     "subtype": "1",
+     "name": "HmIP-PCBS2 8",
+     "chars": [
+      "Name=\"HmIP-PCBS2 8\"",
+      "On=false"
+     ]
+    }
+   ]
+  }
+ ],
+ "HmIP-PCBS2/Outlet/subs": [
+  "HmIP-RF.VCU8775962:0.UNREACH",
+  "HmIP-RF.VCU8775962:0.UNREACH",
+  "HmIP-RF.VCU8775962:3.STATE",
+  "HmIP-RF.VCU8775962:7.STATE"
+ ],
+ "HmIP-PCBS2/Lightbulb": [
+  {
+   "id": "1a0fca25-f146-4b21-bf69-6f5e808e8e3a",
+   "name": "HmIP-PCBS2",
+   "services": [
+    {
+     "type": "AccessoryInformation",
+     "name": "",
+     "chars": [
+      "Identify=false",
+      "Manufacturer=\"eQ-3\"",
+      "Model=\"HmIP-PCBS2\"",
+      "Name=\"HmIP-PCBS2\"",
+      "Serial Number=\"VCU8775962\"",
+      "Firmware Revision=\"1.10.10\""
+     ]
+    },
+    {
+     "type": "Switch",
+     "subtype": "0",
+     "name": "HmIP-PCBS2 4",
+     "chars": [
+      "Name=\"HmIP-PCBS2 4\"",
+      "On=false"
+     ]
+    },
+    {
+     "type": "Switch",
+     "subtype": "1",
+     "name": "HmIP-PCBS2 8",
+     "chars": [
+      "Name=\"HmIP-PCBS2 8\"",
+      "On=false"
+     ]
+    }
+   ]
+  }
+ ],
+ "HmIP-PCBS2/Lightbulb/subs": [
+  "HmIP-RF.VCU8775962:0.UNREACH",
+  "HmIP-RF.VCU8775962:0.UNREACH",
+  "HmIP-RF.VCU8775962:3.STATE",
+  "HmIP-RF.VCU8775962:7.STATE"
+ ],
+ "HmIP-PCBS2/Fan": [
+  {
+   "id": "1a0fca25-f146-4b21-bf69-6f5e808e8e3a",
+   "name": "HmIP-PCBS2",
+   "services": [
+    {
+     "type": "AccessoryInformation",
+     "name": "",
+     "chars": [
+      "Identify=false",
+      "Manufacturer=\"eQ-3\"",
+      "Model=\"HmIP-PCBS2\"",
+      "Name=\"HmIP-PCBS2\"",
+      "Serial Number=\"VCU8775962\"",
+      "Firmware Revision=\"1.10.10\""
+     ]
+    },
+    {
+     "type": "Switch",
+     "subtype": "0",
+     "name": "HmIP-PCBS2 4",
+     "chars": [
+      "Name=\"HmIP-PCBS2 4\"",
+      "On=false"
+     ]
+    },
+    {
+     "type": "Switch",
+     "subtype": "1",
+     "name": "HmIP-PCBS2 8",
+     "chars": [
+      "Name=\"HmIP-PCBS2 8\"",
+      "On=false"
+     ]
+    }
+   ]
+  }
+ ],
+ "HmIP-PCBS2/Fan/subs": [
+  "HmIP-RF.VCU8775962:0.UNREACH",
+  "HmIP-RF.VCU8775962:0.UNREACH",
+  "HmIP-RF.VCU8775962:3.STATE",
+  "HmIP-RF.VCU8775962:7.STATE"
+ ],
+ "HmIP-PCBS2/Valve": [
+  {
+   "id": "1a0fca25-f146-4b21-bf69-6f5e808e8e3a",
+   "name": "HmIP-PCBS2",
+   "services": [
+    {
+     "type": "AccessoryInformation",
+     "name": "",
+     "chars": [
+      "Identify=false",
+      "Manufacturer=\"eQ-3\"",
+      "Model=\"HmIP-PCBS2\"",
+      "Name=\"HmIP-PCBS2\"",
+      "Serial Number=\"VCU8775962\"",
+      "Firmware Revision=\"1.10.10\""
+     ]
+    },
+    {
+     "type": "Switch",
+     "subtype": "0",
+     "name": "HmIP-PCBS2 4",
+     "chars": [
+      "Name=\"HmIP-PCBS2 4\"",
+      "On=false"
+     ]
+    },
+    {
+     "type": "Switch",
+     "subtype": "1",
+     "name": "HmIP-PCBS2 8",
+     "chars": [
+      "Name=\"HmIP-PCBS2 8\"",
+      "On=false"
+     ]
+    }
+   ]
+  }
+ ],
+ "HmIP-PCBS2/Valve/subs": [
+  "HmIP-RF.VCU8775962:0.UNREACH",
+  "HmIP-RF.VCU8775962:0.UNREACH",
+  "HmIP-RF.VCU8775962:3.STATE",
+  "HmIP-RF.VCU8775962:7.STATE"
+ ],
+ "HmIP-PCBS2/ValveIrrigation": [
+  {
+   "id": "1a0fca25-f146-4b21-bf69-6f5e808e8e3a",
+   "name": "HmIP-PCBS2",
+   "services": [
+    {
+     "type": "AccessoryInformation",
+     "name": "",
+     "chars": [
+      "Identify=false",
+      "Manufacturer=\"eQ-3\"",
+      "Model=\"HmIP-PCBS2\"",
+      "Name=\"HmIP-PCBS2\"",
+      "Serial Number=\"VCU8775962\"",
+      "Firmware Revision=\"1.10.10\""
+     ]
+    },
+    {
+     "type": "Switch",
+     "subtype": "0",
+     "name": "HmIP-PCBS2 4",
+     "chars": [
+      "Name=\"HmIP-PCBS2 4\"",
+      "On=false"
+     ]
+    },
+    {
+     "type": "Switch",
+     "subtype": "1",
+     "name": "HmIP-PCBS2 8",
+     "chars": [
+      "Name=\"HmIP-PCBS2 8\"",
+      "On=false"
+     ]
+    }
+   ]
+  }
+ ],
+ "HmIP-PCBS2/ValveIrrigation/subs": [
+  "HmIP-RF.VCU8775962:0.UNREACH",
+  "HmIP-RF.VCU8775962:0.UNREACH",
+  "HmIP-RF.VCU8775962:3.STATE",
+  "HmIP-RF.VCU8775962:7.STATE"
+ ],
+ "HmIP-PCBS2/undefined": [
+  {
+   "id": "1a0fca25-f146-4b21-bf69-6f5e808e8e3a",
+   "name": "HmIP-PCBS2",
+   "services": [
+    {
+     "type": "AccessoryInformation",
+     "name": "",
+     "chars": [
+      "Identify=false",
+      "Manufacturer=\"eQ-3\"",
+      "Model=\"HmIP-PCBS2\"",
+      "Name=\"HmIP-PCBS2\"",
+      "Serial Number=\"VCU8775962\"",
+      "Firmware Revision=\"1.10.10\""
+     ]
+    },
+    {
+     "type": "Switch",
+     "subtype": "0",
+     "name": "HmIP-PCBS2 4",
+     "chars": [
+      "Name=\"HmIP-PCBS2 4\"",
+      "On=false"
+     ]
+    },
+    {
+     "type": "Switch",
+     "subtype": "1",
+     "name": "HmIP-PCBS2 8",
+     "chars": [
+      "Name=\"HmIP-PCBS2 8\"",
+      "On=false"
+     ]
+    }
+   ]
+  }
+ ],
+ "HmIP-PCBS2/undefined/subs": [
+  "HmIP-RF.VCU8775962:0.UNREACH",
+  "HmIP-RF.VCU8775962:0.UNREACH",
+  "HmIP-RF.VCU8775962:3.STATE",
+  "HmIP-RF.VCU8775962:7.STATE"
+ ]
+}

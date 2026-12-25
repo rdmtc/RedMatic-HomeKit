@@ -1165,16 +1165,22 @@
       "dropdowns": null
     }
   ],
-  "hmip-bsl": [],
-  "hmip-bsm": [
+  "hmip-bsl": [
     {
-      "kind": "channels",
+      "kind": "virtual",
       "first": 4,
       "last": 4,
       "step": 1,
-      "dropdowns": {
-        "type": ["Switch", "Outlet", "Lightbulb", "Fan", "Valve", "ValveIrrigation"]
-      }
+      "dropdowns": null
+    }
+  ],
+  "hmip-bsm": [
+    {
+      "kind": "virtual",
+      "first": 4,
+      "last": 4,
+      "step": 1,
+      "dropdowns": null
     }
   ],
   "hmip-bwth": [
@@ -1326,7 +1332,7 @@
   ],
   "hmip-fsm": [
     {
-      "kind": "channels",
+      "kind": "virtual",
       "first": 2,
       "last": 2,
       "step": 1,
@@ -1337,7 +1343,7 @@
   ],
   "hmip-fsm16": [
     {
-      "kind": "channels",
+      "kind": "virtual",
       "first": 2,
       "last": 2,
       "step": 1,
@@ -1376,44 +1382,36 @@
   ],
   "hmip-pcbs-bat": [
     {
-      "kind": "channels",
+      "kind": "virtual",
       "first": 3,
       "last": 3,
       "step": 1,
-      "dropdowns": {
-        "type": ["Switch", "Outlet", "Lightbulb", "Fan", "Valve", "ValveIrrigation"]
-      }
+      "dropdowns": null
     }
   ],
   "hmip-pcbs": [
     {
-      "kind": "channels",
+      "kind": "virtual",
       "first": 3,
       "last": 3,
       "step": 1,
-      "dropdowns": {
-        "type": ["Switch", "Outlet", "Lightbulb", "Fan", "Valve", "ValveIrrigation"]
-      }
+      "dropdowns": null
     }
   ],
   "hmip-pcbs2": [
     {
-      "kind": "channels",
+      "kind": "virtual",
       "first": 4,
       "last": 4,
       "step": 1,
-      "dropdowns": {
-        "type": ["Switch", "Outlet", "Lightbulb", "Fan", "Valve", "ValveIrrigation"]
-      }
+      "dropdowns": null
     },
     {
-      "kind": "channels",
+      "kind": "virtual",
       "first": 8,
       "last": 8,
       "step": 1,
-      "dropdowns": {
-        "type": ["Switch", "Outlet", "Lightbulb", "Fan", "Valve", "ValveIrrigation"]
-      }
+      "dropdowns": null
     }
   ],
   "hmip-pdt": [
@@ -1427,7 +1425,7 @@
   ],
   "hmip-ps": [
     {
-      "kind": "channels",
+      "kind": "virtual",
       "first": 3,
       "last": 3,
       "step": 1,
@@ -1438,7 +1436,51 @@
   ],
   "hmip-psm": [
     {
-      "kind": "channels",
+      "kind": "virtual",
+      "first": 3,
+      "last": 3,
+      "step": 1,
+      "dropdowns": {
+        "type": ["Outlet", "Switch", "Lightbulb", "Fan", "Valve", "ValveIrrigation"]
+      }
+    }
+  ],
+  "hmip-psm-ch": [
+    {
+      "kind": "virtual",
+      "first": 3,
+      "last": 3,
+      "step": 1,
+      "dropdowns": {
+        "type": ["Outlet", "Switch", "Lightbulb", "Fan", "Valve", "ValveIrrigation"]
+      }
+    }
+  ],
+  "hmip-psm-it": [
+    {
+      "kind": "virtual",
+      "first": 3,
+      "last": 3,
+      "step": 1,
+      "dropdowns": {
+        "type": ["Outlet", "Switch", "Lightbulb", "Fan", "Valve", "ValveIrrigation"]
+      }
+    }
+  ],
+  "hmip-psm-pe": [
+    {
+      "kind": "virtual",
+      "first": 3,
+      "last": 3,
+      "step": 1,
+      "dropdowns": {
+        "type": ["Outlet", "Switch", "Lightbulb", "Fan", "Valve", "ValveIrrigation"]
+      }
+    }
+  ],
+  "hmip-psm-uk": [
+    {
+      "kind": "virtual",
       "first": 3,
       "last": 3,
       "step": 1,

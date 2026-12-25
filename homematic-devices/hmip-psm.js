@@ -1,42 +1,22 @@
 const Accessory = require('./lib/accessory');
+const {addSwitchOutput, eachReceiver} = require('./lib/switch-output');
 
+/* Channel 3 is the output's first virtual receiver and the one the module
+   always published; 4 and 5 are opt-in in the editor (#329). The outlet's
+   "in use" comes from the meter channel 6 for each of them. */
 module.exports = class HmipPsm extends Accessory {
     init(config, node) {
         const {ccu} = node;
-        const dp = config.deviceAddress + ':3.STATE';
-        const name = ccu.channelNames[config.deviceAddress + ':3'];
-        const type = this.option('3', 'type') || 'Outlet';
-
-        switch (type) {
-            case 'ValveIrrigation':
-            // intentional fallthrough
-            case 'Valve': {
-                const service = this.addService('Valve', name, type);
-
-                service.update('ValveType', type === 'ValveIrrigation' ? 1 : 0);
-
-                service
-                    .get('Active', dp, (val) => (val ? 1 : 0))
-                    .get('InUse', dp, (val) => (val ? 1 : 0))
-                    .set('Active', dp, (val) => {
-                        service.update('InUse', val);
-                        return Boolean(val);
-                    });
-                break;
-            }
-
-            case 'Lightbulb':
-            // intentional fallthrough
-            case 'Fan':
-            // intentional fallthrough
-            case 'Switch':
-                this.addService(type, name, type).get('On', dp).set('On', dp);
-                break;
-            default:
-                this.addService('Outlet', name)
-                    .get('On', dp)
-                    .set('On', dp)
-                    .get('OutletInUse', config.deviceAddress + ':6.POWER', (value) => value > 0);
-        }
+        eachReceiver(this, ccu, 3, (index, name, isFirst) => {
+            addSwitchOutput(this, {
+                type: this.option(String(index), 'type') || 'Outlet',
+                plain: 'Outlet',
+                dp: config.deviceAddress + ':' + index + '.STATE',
+                // the first keeps the lookup it always had (the HomeKit name set in the editor, #388)
+                name: isFirst ? ccu.channelNames[config.deviceAddress + ':' + index] : name,
+                onPlain: (service) =>
+                    service.get('OutletInUse', config.deviceAddress + ':6.POWER', (value) => value > 0),
+            });
+        });
     }
 };

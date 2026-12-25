@@ -20,14 +20,20 @@ test('module names normalize the CCU TYPE (case, spaces)', () => {
     assert.ok(!catalogue.hasModule('HmIP-DLD'));
 });
 
-test('single-channel actuator: one fixed channel row with the type dropdown', () => {
+test("single-output HmIP actuator: the output's three receivers with the type dropdown, 2 and 3 opt-in (#329)", () => {
     const d = catalogue.describeDevice(device('HmIP-PSM', 'ABC', 8), {ABC: 'Steckdose', 'ABC:3': 'Kanal 3'});
     assert.equal(d.supported, true);
     assert.deepEqual(d.options, []);
-    assert.equal(d.channels.length, 1);
-    assert.equal(d.channels[0].address, 'ABC:3');
+    assert.deepEqual(
+        d.channels.map((c) => [c.address, Boolean(c.virtual)]),
+        [
+            ['ABC:3', false],
+            ['ABC:4', true],
+            ['ABC:5', true],
+        ],
+    );
     assert.equal(d.channels[0].name, 'Kanal 3');
-    assert.equal(d.channels[0].fixed, true);
+    assert.equal(d.channels[0].fixed, false);
     assert.deepEqual(d.channels[0].dropdowns.type, [
         'Outlet',
         'Switch',

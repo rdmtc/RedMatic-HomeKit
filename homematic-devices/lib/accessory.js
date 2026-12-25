@@ -192,6 +192,24 @@ module.exports = class Accessory {
             });
     }
 
+    /**
+     * HmIP actuators have three virtual receivers per output. The first is
+     * the one the modules always published: on unless unchecked in the
+     * editor. The other two are opt-in ({enabled: true}, #329).
+     */
+    receiverOn(index, first = false) {
+        return first ? this.option(index) : Boolean(this.option(index, 'enabled'));
+    }
+
+    /**
+     * Use up the subtype number of a service that is not created (a receiver
+     * unchecked in the editor), so every other service keeps its subtype and
+     * HomeKit its pairing data (D-4).
+     */
+    skipService() {
+        this.subtypeCounter++;
+    }
+
     addService(type, name, subtypeIdentifier = '') {
         const subtype = subtypeIdentifier + String(this.subtypeCounter++);
         if (this.acc.getService(subtype)) {

@@ -1,39 +1,19 @@
 const Accessory = require('./lib/accessory');
+const {addSwitchOutput, eachReceiver} = require('./lib/switch-output');
 
+/* Channel 2 is the output's first virtual receiver and the one the module
+   always published; 3 and 4 are opt-in in the editor (#329). */
 module.exports = class HmipFsm extends Accessory {
     init(config, node) {
         const {ccu} = node;
-        const dp = config.deviceAddress + ':2.STATE';
-        const name = ccu.channelNames[config.deviceAddress + ':2'];
-        const type = this.option('2', 'type') || 'Outlet';
-
-        switch (type) {
-            case 'ValveIrrigation':
-            // intentional fallthrough
-            case 'Valve': {
-                const service = this.addService('Valve', name, type);
-
-                service.update('ValveType', type === 'ValveIrrigation' ? 1 : 0);
-
-                service
-                    .get('Active', dp, (val) => (val ? 1 : 0))
-                    .get('InUse', dp, (val) => (val ? 1 : 0))
-                    .set('Active', dp, (val) => {
-                        service.update('InUse', val);
-                        return Boolean(val);
-                    });
-                break;
-            }
-
-            case 'Lightbulb':
-            // intentional fallthrough
-            case 'Fan':
-            // intentional fallthrough
-            case 'Outlet':
-                this.addService(type, name, type).get('On', dp).set('On', dp);
-                break;
-            default:
-                this.addService('Switch', name).get('On', dp).set('On', dp);
-        }
+        eachReceiver(this, ccu, 2, (index, name, isFirst) => {
+            addSwitchOutput(this, {
+                type: this.option(String(index), 'type') || 'Outlet',
+                plain: 'Switch',
+                dp: config.deviceAddress + ':' + index + '.STATE',
+                // the first keeps the lookup it always had (the HomeKit name set in the editor, #388)
+                name: isFirst ? ccu.channelNames[config.deviceAddress + ':' + index] : name,
+            });
+        });
     }
 };

@@ -4213,6 +4213,7 @@
   "verdict": "not replaceable",
   "delegate": null,
   "classes": [
+   "identity",
    "services",
    "subtype",
    "service-name",
@@ -4221,10 +4222,9 @@
    "values",
    "writes",
    "editor",
-   "editor-fixed",
    "editor-added"
   ],
-  "scenarios": 7,
+  "scenarios": 22,
   "first": {
    "scenario": "default",
    "class": "services",
@@ -4240,6 +4240,7 @@
    "generic": "\"Switch\""
   },
   "residual": [
+   "identity",
    "services",
    "characteristics",
    "subscriptions",
@@ -4255,6 +4256,7 @@
   "verdict": "not replaceable",
   "delegate": null,
   "classes": [
+   "identity",
    "services",
    "subtype",
    "service-name",
@@ -4263,10 +4265,9 @@
    "values",
    "writes",
    "editor",
-   "editor-fixed",
    "editor-added"
   ],
-  "scenarios": 7,
+  "scenarios": 22,
   "first": {
    "scenario": "default",
    "class": "services",
@@ -4282,6 +4283,7 @@
    "generic": "\"Switch\""
   },
   "residual": [
+   "identity",
    "services",
    "characteristics",
    "subscriptions",
@@ -4615,9 +4617,10 @@
    "subscriptions",
    "values",
    "writes",
+   "editor",
    "editor-added"
   ],
-  "scenarios": 1,
+  "scenarios": 4,
   "first": {
    "scenario": "default",
    "class": "services",
@@ -4637,7 +4640,8 @@
    "characteristics",
    "subscriptions",
    "values",
-   "writes"
+   "writes",
+   "editor"
   ]
  },
  "HmIP-BSM": {
@@ -4647,17 +4651,16 @@
   "verdict": "not replaceable",
   "delegate": null,
   "classes": [
+   "identity",
    "services",
    "subtype",
    "service-name",
-   "characteristics",
-   "subscriptions",
    "values",
    "writes",
-   "editor-fixed",
+   "editor",
    "editor-added"
   ],
-  "scenarios": 7,
+  "scenarios": 4,
   "first": {
    "scenario": "default",
    "class": "services",
@@ -4673,11 +4676,11 @@
    "generic": "\"Switch\""
   },
   "residual": [
+   "identity",
    "services",
-   "characteristics",
-   "subscriptions",
    "values",
-   "writes"
+   "writes",
+   "editor"
   ]
  },
  "HmIP-BWTH": {
@@ -5021,6 +5024,7 @@
   "verdict": "not replaceable",
   "delegate": null,
   "classes": [
+   "identity",
    "services",
    "subtype",
    "service-name",
@@ -5028,10 +5032,9 @@
    "subscriptions",
    "values",
    "writes",
-   "editor-fixed",
    "editor-added"
   ],
-  "scenarios": 7,
+  "scenarios": 22,
   "first": {
    "scenario": "default",
    "class": "services",
@@ -5047,6 +5050,7 @@
    "generic": "\"Switch\""
   },
   "residual": [
+   "identity",
    "services",
    "characteristics",
    "subscriptions",
@@ -5208,17 +5212,16 @@
   "verdict": "not replaceable",
   "delegate": null,
   "classes": [
+   "identity",
    "services",
    "subtype",
    "service-name",
-   "characteristics",
-   "subscriptions",
    "values",
    "writes",
-   "editor-fixed",
+   "editor",
    "editor-added"
   ],
-  "scenarios": 7,
+  "scenarios": 4,
   "first": {
    "scenario": "default",
    "class": "subtype",
@@ -5227,18 +5230,18 @@
    "generic": "\"3\""
   },
   "firstResidual": {
-   "scenario": "VCU3830359:3 type=Outlet",
-   "class": "services",
-   "path": ".structure[0].services[0].type",
-   "module": "\"Switch\"",
-   "generic": "\"Outlet\""
+   "scenario": "default",
+   "class": "editor",
+   "path": ".editor.rows.VCU3830359:3.dropdowns",
+   "module": "null",
+   "generic": "{\"type\":[\"Switch\",\"Outlet\",\"Lightbulb\",\"Fan\",\"Valve\",\"ValveIrrigation\"]}"
   },
   "residual": [
+   "identity",
    "services",
-   "characteristics",
-   "subscriptions",
    "values",
-   "writes"
+   "writes",
+   "editor"
   ]
  },
  "HmIP-PCBS-BAT": {
@@ -5248,17 +5251,17 @@
   "verdict": "not replaceable",
   "delegate": null,
   "classes": [
+   "identity",
    "services",
    "subtype",
    "service-name",
-   "characteristics",
    "subscriptions",
    "values",
    "writes",
-   "editor-fixed",
+   "editor",
    "editor-added"
   ],
-  "scenarios": 7,
+  "scenarios": 4,
   "first": {
    "scenario": "default",
    "class": "subtype",
@@ -5267,18 +5270,19 @@
    "generic": "\"battery\""
   },
   "firstResidual": {
-   "scenario": "VCU9341719:3 type=Outlet",
-   "class": "services",
-   "path": ".structure[0].services[1].type",
-   "module": "\"Switch\"",
-   "generic": "\"Outlet\""
+   "scenario": "default",
+   "class": "editor",
+   "path": ".editor.rows.VCU9341719:3.dropdowns",
+   "module": "null",
+   "generic": "{\"type\":[\"Switch\",\"Outlet\",\"Lightbulb\",\"Fan\",\"Valve\",\"ValveIrrigation\"]}"
   },
   "residual": [
+   "identity",
    "services",
-   "characteristics",
    "subscriptions",
    "values",
-   "writes"
+   "writes",
+   "editor"
   ]
  },
  "HmIP-PCBS2": {
@@ -5288,17 +5292,11 @@
   "verdict": "not replaceable",
   "delegate": null,
   "classes": [
-   "services",
    "subtype",
-   "service-name",
-   "characteristics",
-   "subscriptions",
-   "values",
-   "writes",
-   "editor-fixed",
+   "editor",
    "editor-added"
   ],
-  "scenarios": 13,
+  "scenarios": 7,
   "first": {
    "scenario": "default",
    "class": "subtype",
@@ -5307,18 +5305,14 @@
    "generic": "\"4\""
   },
   "firstResidual": {
-   "scenario": "VCU8775962:4 type=Outlet",
-   "class": "services",
-   "path": ".structure[0].services[0].type",
-   "module": "\"Switch\"",
-   "generic": "\"Outlet\""
+   "scenario": "default",
+   "class": "editor",
+   "path": ".editor.rows.VCU8775962:10.dropdowns",
+   "module": "null",
+   "generic": "{\"type\":[\"Switch\",\"Outlet\",\"Lightbulb\",\"Fan\",\"Valve\",\"ValveIrrigation\"]}"
   },
   "residual": [
-   "services",
-   "characteristics",
-   "subscriptions",
-   "values",
-   "writes"
+   "editor"
   ]
  },
  "HmIP-PDT": {
