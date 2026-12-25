@@ -5,7 +5,7 @@ Notable changes to redmatic-homekit. Format follows
 user-visible change and the reason, not the commit list (the release notes
 append commits automatically).
 
-## Unreleased
+## 4.4.0 — 2026-12-25
 
 ### Added
 
@@ -23,8 +23,9 @@ append commits automatically).
 ### Changed
 
 - **HmIP-BSM, HmIP-PCBS, HmIP-PCBS-BAT, HmIP-PCBS2: no service type dropdown
-  any more.** The editor offered one, but these modules always published a
-  Lightbulb (BSM) or a Switch (PCBS) whatever was chosen.
+  any more.** It never had any effect: the editor offered one, but these
+  modules always published a Lightbulb (BSM) or a Switch (PCBS) whatever was
+  chosen. Their pairings stay as they are.
 
 ## 4.3.1 — 2026-12-25
 
