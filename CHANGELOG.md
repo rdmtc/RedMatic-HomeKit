@@ -5,6 +5,20 @@ Notable changes to redmatic-homekit. Format follows
 user-visible change and the reason, not the commit list (the release notes
 append commits automatically).
 
+## 4.3.1 — 2026-12-25
+
+### Fixed
+
+- **HM-LC-RGBW-WM and HB-UNI-RGB-LED-CTRL: after white from Apple Home no
+  colour could be set any more** (#163, reported by @ddfr-lab - thanks for the
+  debug log that pinned it down). The device has a single colour value in
+  which 200 means white, and HomeKit sends hue and saturation separately.
+  After a white, the module forgot the last hue and kept treating every new
+  colour as white, so the light stayed white until a colour was set in the
+  CCU. It now remembers the saturation HomeKit sends and the last real hue,
+  so a colour after white is written as that colour again. While white, the
+  Home app keeps showing the last hue instead of a clamped 360°.
+
 ## 4.3.0 — 2026-11-30
 
 ### Added
